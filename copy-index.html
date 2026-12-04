@@ -1,0 +1,824 @@
+<!doctype html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>index.html ni nusxalash</title><style>body{font-family:system-ui,sans-serif;margin:0;padding:20px;background:#f8fafc;color:#0f172a}h1{font-size:18px}p{font-size:13px;color:#475569;line-height:1.5}button{width:100%;padding:16px;border:0;border-radius:14px;background:#1e3a8a;color:#fff;font-size:16px;font-weight:700}textarea{width:100%%;height:45vh;margin-top:12px;font:11px monospace;border:1px solid #cbd5e1;border-radius:12px;padding:8px;box-sizing:border-box}</style></head><body><h1>Yangi index.html ni nusxalash</h1><p>1. Pastdagi tugmani bosing.<br>2. GitHub dagi <b>1-davomat</b> repositoriyasiga kiring → <b>index.html</b> → qalam (✏️) tugmasi.<br>3. Eski kodni hammasini o‘chirib, yangisini yopishtiring → <b>Commit changes</b>.</p><button onclick="copyIt()">📋 Kodni nusxalash</button><textarea id="t" readonly>&lt;!doctype html&gt;
+&lt;html lang=&quot;uz&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;title&gt;1-maktab — elektron davomat tizimi | 1–11 sinflar&lt;/title&gt;
+&lt;meta name=&quot;description&quot; content=&quot;1-maktab uchun elektron davomat tizimi: 1–11 sinflar, o‘quvchilar, ustozlar, sinf rahbarlari va kunlik davomatni onlayn yuritish.&quot;&gt;
+&lt;meta name=&quot;keywords&quot; content=&quot;davomat, elektron davomat, maktab, 1-maktab, o‘quvchilar, ustozlar, sinf rahbari&quot;&gt;
+&lt;meta name=&quot;author&quot; content=&quot;1-maktab&quot;&gt;
+&lt;meta name=&quot;robots&quot; content=&quot;index, follow&quot;&gt;
+&lt;meta name=&quot;theme-color&quot; content=&quot;#1e3a8a&quot;&gt;
+&lt;link rel=&quot;canonical&quot; href=&quot;https://1-davomat.pages.dev/&quot;&gt;
+&lt;link rel=&quot;icon&quot; type=&quot;image/svg+xml&quot; href=&quot;favicon.svg&quot;&gt;
+&lt;link rel=&quot;apple-touch-icon&quot; href=&quot;favicon.svg&quot;&gt;
+&lt;!-- Open Graph --&gt;
+&lt;meta property=&quot;og:type&quot; content=&quot;website&quot;&gt;
+&lt;meta property=&quot;og:site_name&quot; content=&quot;1-maktab davomat portali&quot;&gt;
+&lt;meta property=&quot;og:locale&quot; content=&quot;uz_UZ&quot;&gt;
+&lt;meta property=&quot;og:title&quot; content=&quot;1-maktab — elektron davomat tizimi&quot;&gt;
+&lt;meta property=&quot;og:description&quot; content=&quot;1–11 sinflar, o‘quvchilar, ustozlar va kunlik davomatni yuritish uchun elektron tizim.&quot;&gt;
+&lt;meta property=&quot;og:url&quot; content=&quot;https://1-davomat.pages.dev/&quot;&gt;
+&lt;meta property=&quot;og:image&quot; content=&quot;https://1-davomat.pages.dev/og-image.jpg&quot;&gt;
+&lt;meta property=&quot;og:image:alt&quot; content=&quot;1-maktab elektron davomat tizimi&quot;&gt;
+&lt;!-- Twitter --&gt;
+&lt;meta name=&quot;twitter:card&quot; content=&quot;summary_large_image&quot;&gt;
+&lt;meta name=&quot;twitter:title&quot; content=&quot;1-maktab — elektron davomat tizimi&quot;&gt;
+&lt;meta name=&quot;twitter:description&quot; content=&quot;1–11 sinflar, o‘quvchilar, ustozlar va kunlik davomatni yuritish uchun elektron tizim.&quot;&gt;
+&lt;meta name=&quot;twitter:image&quot; content=&quot;https://1-davomat.pages.dev/og-image.jpg&quot;&gt;
+&lt;meta name=&quot;referrer&quot; content=&quot;strict-origin-when-cross-origin&quot;&gt;
+&lt;link rel=&quot;preconnect&quot; href=&quot;https://cdn.tailwindcss.com&quot; crossorigin&gt;
+&lt;link rel=&quot;preconnect&quot; href=&quot;https://images.pexels.com&quot; crossorigin&gt;
+&lt;script src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;
+&lt;style&gt;
+  body{font-family:system-ui,-apple-system,&quot;Segoe UI&quot;,Roboto,sans-serif}
+  .girih{background-color:#1e3a8a;background-image:radial-gradient(circle at 18% 22%,rgba(13,148,136,.30) 0%,transparent 48%),radial-gradient(circle at 86% 78%,rgba(255,255,255,.10) 0%,transparent 45%),linear-gradient(135deg,#0f172a 0%,#1e3a8a 58%,#0d9488 100%)}
+  ::-webkit-scrollbar{width:7px;height:7px}::-webkit-scrollbar-thumb{background:#cbd5e1;border-radius:99px}
+  .hide{display:none !important}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body class=&quot;bg-[#f8fafc] text-[#0f172a]&quot;&gt;
+&lt;!-- ===== login ===== --&gt;
+&lt;div id=&quot;loginscreen&quot; class=&quot;fixed inset-0 z-40 bg-slate-900/70 backdrop-blur-sm flex items-center justify-center p-4&quot;&gt;
+  &lt;div class=&quot;bg-white rounded-2xl max-w-md w-full shadow-2xl overflow-hidden&quot;&gt;
+    &lt;div class=&quot;girih p-6 text-white&quot;&gt;
+      &lt;div class=&quot;text-xs font-bold bg-white/15 inline-block px-3 py-1 rounded-full text-teal-200&quot;&gt;1-maktab avtorizatsiya&lt;/div&gt;
+      &lt;h1 class=&quot;text-xl font-extrabold mt-2&quot;&gt;elektron davomat tizimi&lt;/h1&gt;
+      &lt;p class=&quot;text-xs text-slate-200 mt-1&quot;&gt;faqat &lt;b&gt;anorboyevramazon108@gmail.com&lt;/b&gt; administrator bo‘ladi. boshqa barcha akkountlar — &lt;b&gt;ustoz&lt;/b&gt;.&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;p-5 space-y-3&quot;&gt;
+      &lt;div&gt;
+        &lt;label for=&quot;loginemail&quot; class=&quot;block text-xs font-semibold text-slate-700 mb-1&quot;&gt;elektron pochta&lt;/label&gt;
+        &lt;input id=&quot;loginemail&quot; type=&quot;email&quot; autocomplete=&quot;username&quot; placeholder=&quot;anorboyevramazon108@gmail.com&quot; class=&quot;w-full h-10 px-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#1e3a8a]&quot;&gt;
+      &lt;/div&gt;
+      &lt;div id=&quot;namewrap&quot;&gt;
+        &lt;label for=&quot;loginname&quot; class=&quot;block text-xs font-semibold text-slate-700 mb-1&quot;&gt;ism-familiya (yangi ustoz uchun)&lt;/label&gt;
+        &lt;input id=&quot;loginname&quot; type=&quot;text&quot; autocomplete=&quot;name&quot; placeholder=&quot;yangi ustoz F.I.Sh.&quot; class=&quot;w-full h-10 px-3 rounded-xl border border-slate-300 text-sm&quot;&gt;
+      &lt;/div&gt;
+      &lt;div&gt;
+        &lt;label for=&quot;loginpass&quot; class=&quot;block text-xs font-semibold text-slate-700 mb-1&quot;&gt;parol (ixtiyoriy)&lt;/label&gt;
+        &lt;input id=&quot;loginpass&quot; type=&quot;password&quot; autocomplete=&quot;current-password&quot; placeholder=&quot;••••••&quot; class=&quot;w-full h-10 px-3 rounded-xl border border-slate-300 text-sm&quot;&gt;
+      &lt;/div&gt;
+      &lt;div id=&quot;rolehint&quot; class=&quot;text-xs rounded-xl border px-3 py-2 bg-blue-50 border-blue-200 text-blue-900&quot;&gt;hozircha ustoz (o‘qituvchi) sifatida kiriladi.&lt;/div&gt;
+      &lt;button onclick=&quot;doLogin()&quot; class=&quot;w-full h-11 rounded-xl bg-[#1e3a8a] hover:bg-[#172e6e] text-white text-sm font-bold&quot;&gt;kirish / ro‘yxatdan o‘tish&lt;/button&gt;
+      &lt;div class=&quot;grid grid-cols-2 gap-2 pt-1&quot;&gt;
+        &lt;button onclick=&quot;quickLogin(&#x27;admin&#x27;)&quot; class=&quot;h-9 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-900 text-xs font-bold&quot;&gt;👑 admin daler&lt;/button&gt;
+        &lt;button onclick=&quot;quickLogin(&#x27;teacher&#x27;)&quot; class=&quot;h-9 rounded-xl bg-teal-100 hover:bg-teal-200 text-teal-900 text-xs font-bold&quot;&gt;👨‍🏫 ustoz (demo)&lt;/button&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- ===== app ===== --&gt;
+&lt;div id=&quot;app&quot; class=&quot;min-h-screen flex flex-col&quot;&gt;
+  &lt;header class=&quot;sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200&quot;&gt;
+    &lt;div class=&quot;max-w-[1440px] mx-auto px-4 h-16 flex items-center justify-between gap-3&quot;&gt;
+      &lt;div class=&quot;flex items-center gap-3&quot;&gt;
+        &lt;div class=&quot;w-10 h-10 rounded-xl girih flex items-center justify-center text-white font-extrabold&quot;&gt;1&lt;/div&gt;
+        &lt;div&gt;
+          &lt;h1 class=&quot;text-base font-extrabold&quot;&gt;1-maktab davomat portali&lt;/h1&gt;
+          &lt;p class=&quot;text-[11px] text-slate-500&quot;&gt;1–11-sinflar • ustozlar • kunlik davomat&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;flex items-center gap-2&quot;&gt;
+        &lt;div id=&quot;userbadge&quot; class=&quot;flex items-center gap-2 border border-slate-200 bg-slate-50 rounded-xl pl-2 pr-3 py-1&quot;&gt;&lt;/div&gt;
+        &lt;button onclick=&quot;logout()&quot; class=&quot;px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-bold&quot;&gt;chiqish&lt;/button&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/header&gt;
+  &lt;div class=&quot;max-w-[1440px] w-full mx-auto flex-1 flex flex-col lg:flex-row gap-6 p-4 sm:p-6&quot;&gt;
+    &lt;aside class=&quot;w-full lg:w-64 shrink-0&quot;&gt;
+      &lt;nav id=&quot;nav&quot; class=&quot;bg-white rounded-2xl border border-slate-200 p-2.5 flex lg:flex-col gap-1.5 overflow-x-auto&quot;&gt;&lt;/nav&gt;
+      &lt;div class=&quot;hidden lg:block bg-white rounded-2xl border border-slate-200 p-4 mt-4 text-xs text-slate-600 leading-relaxed&quot;&gt;
+        &lt;b class=&quot;text-slate-900&quot;&gt;rollar:&lt;/b&gt; faqat &lt;span class=&quot;font-mono text-[#1e3a8a] break-all&quot;&gt;anorboyevramazon108@gmail.com&lt;/span&gt; — administrator. boshqalar — ustoz va faqat o‘ziga biriktirilgan sinfga davomat qiladi.
+      &lt;/div&gt;
+    &lt;/aside&gt;
+    &lt;main id=&quot;main&quot; class=&quot;flex-1 min-w-0&quot;&gt;&lt;/main&gt;
+  &lt;/div&gt;
+  &lt;footer class=&quot;border-t border-slate-200 bg-white px-4 py-4 text-center text-[11px] text-slate-500&quot;&gt;
+    1-maktab elektron davomat tizimi • maʼlumotlar brauzeringizda (localStorage) saqlanadi
+  &lt;/footer&gt;
+&lt;/div&gt;
+&lt;div id=&quot;toast&quot; class=&quot;fixed bottom-5 right-5 z-50 hide bg-slate-900 text-white text-xs px-4 py-3 rounded-xl shadow-2xl&quot;&gt;&lt;/div&gt;
+&lt;!-- ===== oynalar (ustoz / sinf / o‘quvchi tahrirlash) ===== --&gt;
+&lt;div id=&quot;modal&quot; class=&quot;fixed inset-0 z-50 hide bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4&quot;&gt;
+  &lt;div class=&quot;bg-white rounded-2xl w-full max-w-lg shadow-2xl overflow-hidden max-h-[92vh] flex flex-col&quot;&gt;
+    &lt;div class=&quot;girih p-4 text-white flex items-center justify-between gap-3&quot;&gt;
+      &lt;h3 id=&quot;modaltitle&quot; class=&quot;font-extrabold text-sm&quot;&gt;&lt;/h3&gt;
+      &lt;button onclick=&quot;closeModal()&quot; class=&quot;text-white/80 hover:text-white text-2xl leading-none&quot;&gt;×&lt;/button&gt;
+    &lt;/div&gt;
+    &lt;div id=&quot;modalbody&quot; class=&quot;p-5 overflow-y-auto space-y-3 text-sm&quot;&gt;&lt;/div&gt;
+    &lt;div id=&quot;modalfoot&quot; class=&quot;p-4 border-t border-slate-200 flex gap-2 justify-end flex-wrap&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;script&gt;
+/* ============ sozlamalar ============ */
+var admin_email = &quot;anorboyevramazon108@gmail.com&quot;;
+var key = &quot;maktab1_v1&quot;;
+/* Eslatma: bu kalit ochiq sayt kodida ko‘rinadi. Card ulansa yoki kalit o‘g‘irlansa, uni almashtiring. */
+var GEMINI_API_KEY = &quot;AQ.Ab8RN6Kbp4AoldTICL5_Ya0y15kGpLatKx__cezNG6iUrBastg&quot;;
+var AI_MODELS = [&quot;gemini-2.0-flash&quot;,&quot;gemini-2.5-flash&quot;,&quot;gemini-2.0-flash-lite&quot;];
+var portraits = [
+  &quot;https://images.pexels.com/photos/13392786/pexels-photo-13392786.png?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940&quot;,
+  &quot;https://images.pexels.com/photos/16160869/pexels-photo-16160869.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940&quot;,
+  &quot;https://images.pexels.com/photos/8617769/pexels-photo-8617769.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940&quot;,
+  &quot;https://images.pexels.com/photos/16160962/pexels-photo-16160962.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940&quot;,
+  &quot;https://images.pexels.com/photos/17050931/pexels-photo-17050931.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940&quot;,
+  &quot;https://images.pexels.com/photos/16160848/pexels-photo-16160848.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940&quot;,
+  &quot;https://images.pexels.com/photos/16160861/pexels-photo-16160861.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940&quot;,
+  &quot;https://images.pexels.com/photos/33970123/pexels-photo-33970123.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940&quot;
+];
+var attStatusMap = { present:{label:&quot;keldi&quot;,cls:&quot;bg-emerald-600&quot;}, absent:{label:&quot;kelmadi&quot;,cls:&quot;bg-red-600&quot;}, excused:{label:&quot;sababli&quot;,cls:&quot;bg-amber-600&quot;}, late:{label:&quot;kechikdi&quot;,cls:&quot;bg-blue-600&quot;} };
+var today = new Date().toISOString().slice(0,10);
+/* ============ seed maʼlumotlar ============ */
+function seed(){
+  var users = [{id:1,name:&quot;admin daler&quot;,email:admin_email,password:&quot;admin123&quot;,role:&quot;admin&quot;,subject:&quot;maktab bosh administratori&quot;,phone:&quot;+998 90 108 00 01&quot;,avatarurl:portraits[0],qualification:&quot;boshqaruv oliy toifasi&quot;,experience:12}];
+  var t = [
+    [&quot;karimova dilnoza rustamovna&quot;,&quot;dilnoza.karimova@maktab.uz&quot;,&quot;matematika va algebra&quot;,1,&quot;+998 90 345 12 88&quot;,&quot;oliy toifali o‘qituvchi&quot;,14],
+    [&quot;tursunov jahongir odilovich&quot;,&quot;jahongir.tursunov@maktab.uz&quot;,&quot;fizika va astronomiya&quot;,2,&quot;+998 93 512 44 90&quot;,&quot;oliy toifali o‘qituvchi&quot;,11],
+    [&quot;mirzayeva sevara bahodirovna&quot;,&quot;sevara.mirzayeva@maktab.uz&quot;,&quot;ingliz tili&quot;,3,&quot;+998 99 811 23 45&quot;,&quot;1-toifali o‘qituvchi&quot;,8],
+    [&quot;yusupov otabek shavkatovich&quot;,&quot;otabek.yusupov@maktab.uz&quot;,&quot;tarix&quot;,4,&quot;+998 94 609 77 12&quot;,&quot;oliy toifali o‘qituvchi&quot;,16],
+    [&quot;normatova gulnora sobirovna&quot;,&quot;gulnora.normatova@maktab.uz&quot;,&quot;ona tili va adabiyot&quot;,5,&quot;+998 97 722 89 01&quot;,&quot;oliy toifali o‘qituvchi&quot;,19],
+    [&quot;sodiqov sardorbek ulug‘bekovich&quot;,&quot;sardor.sodiqov@maktab.uz&quot;,&quot;informatika va IT&quot;,6,&quot;+998 90 998 31 74&quot;,&quot;1-toifali o‘qituvchi&quot;,6],
+    [&quot;rahimova mohira anvarovna&quot;,&quot;mohira.rahimova@maktab.uz&quot;,&quot;boshlang‘ich ta&#x27;lim (1–4)&quot;,7,&quot;+998 91 404 55 66&quot;,&quot;oliy toifali o‘qituvchi&quot;,15]
+  ];
+  t.forEach(function(t,i){ users.push({id:i+2,name:t[0],email:t[1],password:&quot;ustoz123&quot;,role:&quot;teacher&quot;,subject:t[2],phone:t[4],avatarurl:portraits[t[3]],qualification:t[5],experience:t[6]}); });
+  var defs = [[1,&quot;a&quot;,7],[1,&quot;b&quot;,3],[2,&quot;a&quot;,7],[3,&quot;a&quot;,3],[4,&quot;a&quot;,7],[5,&quot;a&quot;,8],[5,&quot;b&quot;,4],[6,&quot;a&quot;,6],[7,&quot;a&quot;,2],[8,&quot;a&quot;,4],[9,&quot;a&quot;,5],[9,&quot;b&quot;,4],[10,&quot;a&quot;,6],[11,&quot;a&quot;,6]];
+  var classes = defs.map(function(d,i){ return {id:i+1,grade:d[0],section:d[1],name:d[0]+&quot;-&quot;+d[1],room:(d[0]&lt;5?100:200+d[0]*3)+&quot;-xona&quot;,shift:(i===6||i===11)?&quot;2-smena&quot;:&quot;1-smena&quot;,homeroomid:d[2]}; });
+  var m = [&quot;asadbek&quot;,&quot;javohir&quot;,&quot;sardorbek&quot;,&quot;ulug‘bek&quot;,&quot;bekzod&quot;,&quot;diyorbek&quot;,&quot;shohruh&quot;,&quot;azizbek&quot;,&quot;muhammadali&quot;,&quot;islombek&quot;];
+  var f = [&quot;madinabonu&quot;,&quot;sevinch&quot;,&quot;rayhona&quot;,&quot;zilola&quot;,&quot;maftuna&quot;,&quot;mushtariy&quot;,&quot;durdona&quot;,&quot;malika&quot;,&quot;charos&quot;,&quot;mohinur&quot;];
+  var lm = [&quot;abdullayev&quot;,&quot;karimov&quot;,&quot;toshpo‘latov&quot;,&quot;qodirov&quot;,&quot;ergashev&quot;,&quot;xolmatov&quot;,&quot;rustamov&quot;,&quot;sobirov&quot;,&quot;nazarov&quot;,&quot;oripov&quot;];
+  var lf = [&quot;abdullayeva&quot;,&quot;karimova&quot;,&quot;toshpo‘latova&quot;,&quot;qodirova&quot;,&quot;ergasheva&quot;,&quot;xolmatova&quot;,&quot;rustamova&quot;,&quot;sobirova&quot;,&quot;nazarova&quot;,&quot;oripova&quot;];
+  var students = [], sid = 1;
+  classes.forEach(function(c,ci){
+    var n = 9 + (ci%3);
+    for(var k=0;k&lt;n;k++){
+      var male = (k+ci)%2===0;
+      students.push({id:sid++,classid:c.id,fullname:(male?lm[(k*3+ci)%10]:lf[(k*3+ci)%10])+&quot; &quot;+(male?m[(k+ci)%10]:f[(k+ci)%10]),father:lm[(k*3+ci)%10],mother:lf[(k*3+ci)%10],gender:male?&quot;o‘g‘il&quot;:&quot;qiz&quot;,year:2025-(c.grade+6),parentphone:&quot;+998 90 &quot;+(100+ci*17+k*13)+&quot; &quot;+(10+k)+&quot; &quot;+(10+k)});
+    }
+  });
+  var assignments = [], aid = 1;
+  classes.forEach(function(c){
+    assignments.push({id:aid++,teacherid:c.homeroomid,classid:c.id,subject:&quot;sinf rahbarligi&quot;,type:&quot;sinf_rahbari&quot;});
+    assignments.push({id:aid++,teacherid:1+((c.id%7)+1),classid:c.id,subject:&quot;fan darsi&quot;,type:&quot;fan_oqituvchisi&quot;});
+  });
+  var att = {}; att[today] = {};
+  classes.forEach(function(c){
+    students.filter(function(s){return s.classid===c.id;}).forEach(function(s,i){
+      att[today][s.id] = { status: i===2&amp;&amp;c.grade%2===1?&quot;absent&quot;:(i===5?&quot;excused&quot;:(i===7&amp;&amp;c.grade&gt;=5?&quot;late&quot;:&quot;present&quot;)), note:&quot;&quot; };
+    });
+  });
+  return {users:users,classes:classes,students:students,assignments:assignments,attendance:att};
+}
+/* ============ holat ============ */
+var data = null, user = null, tab = &quot;dashboard&quot;, date = today, clsid = null, draft = {}, chat = [], importStatusText = &quot;&quot;;
+function load(){ try{ data = JSON.parse(localStorage.getItem(key)); }catch(e){ data = null; } if(!data||!data.users){ data = seed(); save(); } }
+function save(){ try{ localStorage.setItem(key, JSON.stringify(data)); }catch(e){ toast(&quot;saqlashda xatolik&quot;); } }
+function isAdmin(){ return !!user &amp;&amp; user.role===&quot;admin&quot; &amp;&amp; user.email.toLowerCase()===admin_email; }
+function toast(msg){ var t=document.getElementById(&quot;toast&quot;); t.textContent=msg; t.classList.remove(&quot;hide&quot;); setTimeout(function(){t.classList.add(&quot;hide&quot;);},3200); }
+function esc(s){ return String(s).replace(/&amp;/g,&quot;&amp;amp;&quot;).replace(/&lt;/g,&quot;&amp;lt;&quot;).replace(/&gt;/g,&quot;&amp;gt;&quot;).replace(/&quot;/g,&quot;&amp;quot;&quot;); }
+function myClasses(){
+  if(isAdmin()) return data.classes;
+  var ids = {};
+  data.classes.forEach(function(c){ if(c.homeroomid===user.id) ids[c.id]=1; });
+  data.assignments.forEach(function(a){ if(a.teacherid===user.id) ids[a.classid]=1; });
+  return data.classes.filter(function(c){ return ids[c.id]; });
+}
+function recFor(d,id){ var day=data.attendance[d]||{}; return day[id]||null; }
+function counts(list,d){
+  var c={present:0,absent:0,excused:0,late:0,unmarked:0};
+  list.forEach(function(s){ var r=recFor(d,s.id); c[r&amp;&amp;r.status?r.status:&quot;unmarked&quot;]++; });
+  return c;
+}
+/* ============ login ============ */
+document.getElementById(&quot;loginemail&quot;).addEventListener(&quot;input&quot;,function(){
+  var v=this.value.trim().toLowerCase(), h=document.getElementById(&quot;rolehint&quot;);
+  if(v===admin_email){ h.className=&quot;text-xs rounded-xl border px-3 py-2 bg-emerald-50 border-emerald-300 text-emerald-900&quot;; h.innerHTML=&quot;👑 tasdiqlandi: &lt;b&gt;bosh administrator&lt;/b&gt; huquqi beriladi.&quot;; document.getElementById(&quot;namewrap&quot;).classList.add(&quot;hide&quot;); }
+  else { h.className=&quot;text-xs rounded-xl border px-3 py-2 bg-blue-50 border-blue-200 text-blue-900&quot;; h.innerHTML=&quot;👨‍🏫 ustoz (o‘qituvchi) sifatida kiriladi.&quot;; document.getElementById(&quot;namewrap&quot;).classList.remove(&quot;hide&quot;); }
+});
+function quickLogin(kind){
+  if(kind===&quot;admin&quot;){ document.getElementById(&quot;loginemail&quot;).value=admin_email; doLogin(); }
+  else { var t=data.users.filter(function(u){return u.role===&quot;teacher&quot;;})[0]; document.getElementById(&quot;loginemail&quot;).value=t.email; doLogin(); }
+}
+function doLogin(){
+  var email=(document.getElementById(&quot;loginemail&quot;).value||&quot;&quot;).trim().toLowerCase();
+  var name=(document.getElementById(&quot;loginname&quot;).value||&quot;&quot;).trim();
+  if(!email){ toast(&quot;email kiriting&quot;); return; }
+  var found=data.users.filter(function(u){return u.email.toLowerCase()===email;})[0];
+  if(!found){
+    if(email!==admin_email &amp;&amp; !name){ toast(&quot;yangi ustoz uchun ism-familiya kiriting&quot;); return; }
+    found={id:Date.now(),name:email===admin_email?&quot;admin daler&quot;:name,email:email,password:&quot;ustoz123&quot;,role:email===admin_email?&quot;admin&quot;:&quot;teacher&quot;,subject:email===admin_email?&quot;maktab bosh administratori&quot;:&quot;umumta&#x27;lim fani&quot;,phone:&quot;+998 90 123 45 67&quot;,avatarurl:portraits[Math.floor(Math.random()*portraits.length)],qualification:&quot;oliy toifali o‘qituvchi&quot;,experience:5};
+    data.users.push(found); save();
+  }
+  found.role = found.email.toLowerCase()===admin_email ? &quot;admin&quot; : &quot;teacher&quot;; save();
+  user=found; document.getElementById(&quot;loginscreen&quot;).classList.add(&quot;hide&quot;);
+  tab=&quot;dashboard&quot;; clsid=null; chat=[]; render();
+  toast(user.role===&quot;admin&quot; ? &quot;bosh administrator sifatida kirdingiz&quot; : user.name+&quot; — ustoz kabineti&quot;);
+}
+function logout(){ user=null; document.getElementById(&quot;loginscreen&quot;).classList.remove(&quot;hide&quot;); document.getElementById(&quot;loginemail&quot;).value=&quot;&quot;; }
+/* ============ navigatsiya ============ */
+function navItem(id,label,icon,badge){
+  var active = tab===id;
+  return &#x27;&lt;button onclick=&quot;go(\&#x27;&#x27;+id+&#x27;\&#x27;)&quot; class=&quot;flex items-center justify-between gap-2 px-3.5 py-3 rounded-xl text-xs sm:text-sm font-semibold transition shrink-0 &#x27;+(active?&#x27;bg-[#1e3a8a] text-white&#x27;:&#x27;text-slate-700 hover:bg-slate-100&#x27;)+&#x27;&quot;&gt;&lt;span&gt;&#x27;+icon+&#x27; &#x27;+label+&#x27;&lt;/span&gt;&#x27;+(badge||&#x27;&#x27;)+&#x27;&lt;/button&gt;&#x27;;
+}
+function go(t){ tab=t; render(); window.scrollTo({top:0,behavior:&quot;smooth&quot;}); }
+function render(){
+  if(!user) return;
+  document.getElementById(&quot;userbadge&quot;).innerHTML=&#x27;&lt;img src=&quot;&#x27;+esc(user.avatarurl)+&#x27;&quot; alt=&quot;&#x27;+esc(user.name)+&#x27;&quot; loading=&quot;lazy&quot; class=&quot;w-8 h-8 rounded-lg object-cover border border-slate-300&quot;&gt;&lt;div&gt;&lt;div class=&quot;text-xs font-bold leading-none&quot;&gt;&#x27;+esc(user.name)+&#x27; &lt;span class=&quot;px-1.5 py-0.5 rounded text-[10px] &#x27;+(user.role===&quot;admin&quot;?&quot;bg-amber-100 text-amber-800&quot;:&quot;bg-teal-100 text-teal-800&quot;)+&#x27;&quot;&gt;&#x27;+(user.role===&quot;admin&quot;?&quot;admin&quot;:&quot;ustoz&quot;)+&#x27;&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;text-[10px] text-slate-500 mt-0.5&quot;&gt;&#x27;+esc(user.email)+&#x27;&lt;/div&gt;&lt;/div&gt;&#x27;;
+  document.getElementById(&quot;nav&quot;).innerHTML =
+    navItem(&quot;dashboard&quot;,&quot;bosh sahifa (1–11)&quot;,&quot;🏫&quot;)+
+    navItem(&quot;attendance&quot;,&quot;davomat jurnali&quot;,&quot;✅&quot;)+
+    navItem(&quot;classes&quot;,&quot;sinflar va o‘quvchilar&quot;,&quot;👥&quot;)+
+    navItem(&quot;teachers&quot;,&quot;o‘qituvchilar bazasi&quot;,&quot;👨‍🏫&quot;)+
+    navItem(&quot;admin&quot;,&quot;administrator bo‘limi&quot;,&quot;🛡&quot;)+
+    navItem(&quot;ai&quot;,&quot;AI yordamchi&quot;,&quot;🤖&quot;)+
+    &#x27;&lt;div class=&quot;pt-2 mt-1 border-t border-slate-200&quot;&gt;&lt;button onclick=&quot;downloadSelf()&quot; class=&quot;w-full px-3.5 py-2.5 rounded-xl bg-slate-900 text-white text-xs font-bold&quot;&gt;⬇️ kodni yuklab olish&lt;/button&gt;&lt;/div&gt;&#x27;;
+  var m=document.getElementById(&quot;main&quot;);
+  if(tab===&quot;dashboard&quot;) m.innerHTML=viewDashboard();
+  else if(tab===&quot;attendance&quot;) m.innerHTML=viewAttendance();
+  else if(tab===&quot;classes&quot;) m.innerHTML=viewClasses();
+  else if(tab===&quot;teachers&quot;) m.innerHTML=viewTeachers();
+  else if(tab===&quot;admin&quot;) m.innerHTML=viewAdmin();
+  else if(tab===&quot;ai&quot;) m.innerHTML=viewAI();
+}
+/* ============ bosh sahifa ============ */
+function viewDashboard(){
+  var list=myClasses(), all=data.students, cc=counts(all,date);
+  var rate = all.length? Math.round((cc.present+cc.late)/all.length*100) : 100;
+  var h=&#x27;&lt;div class=&quot;girih rounded-2xl p-6 text-white mb-5&quot;&gt;&lt;div class=&quot;text-xs bg-white/15 inline-block px-3 py-1 rounded-full text-teal-200&quot;&gt;&#x27;+(isAdmin()?&quot;bosh administrator paneli&quot;:&quot;ustoz ishchi kabineti&quot;)+&#x27;&lt;/div&gt;&lt;h2 class=&quot;text-2xl font-extrabold mt-2&quot;&gt;assalomu alaykum, &#x27;+esc(user.name)+&#x27;!&lt;/h2&gt;&lt;p class=&quot;text-xs text-slate-200 mt-1&quot;&gt;&#x27;+(isAdmin()?&quot;1–11-sinflar, o‘quvchilar, ustozlar rasmlari va biriktiruvlarni boshqarasiz.&quot;:&quot;sizga &quot;+list.length+&quot; ta sinf biriktirilgan. har kuni o‘z sinfingizga kirib davomat qiling.&quot;)+&#x27;&lt;/p&gt;&lt;/div&gt;&#x27;;
+  h+=&#x27;&lt;div class=&quot;grid grid-cols-2 xl:grid-cols-4 gap-4 mb-5&quot;&gt;&#x27;
+    +kpi(&quot;sinflar soni&quot;,data.classes.length+&quot; ta&quot;,&quot;1-sinfdan 11-sinfgacha&quot;)
+    +kpi(&quot;o‘quvchilar&quot;,all.length+&quot; nafar&quot;,&quot;barcha sinflar&quot;)
+    +kpi(&quot;ustozlar&quot;,data.users.filter(function(u){return u.role===&quot;teacher&quot;;}).length+&quot; nafar&quot;,&quot;o‘qituvchilar bazasi&quot;)
+    +kpi(&quot;bugungi davomat&quot;,rate+&quot;%&quot;,&quot;keldi &quot;+cc.present+&quot; • kelmadi &quot;+cc.absent)+&#x27;&lt;/div&gt;&#x27;;
+  h+=&#x27;&lt;div class=&quot;bg-white rounded-2xl border border-slate-200 p-5&quot;&gt;&lt;div class=&quot;flex items-center justify-between flex-wrap gap-3 mb-4&quot;&gt;&lt;h3 class=&quot;font-bold&quot;&gt;&#x27;+(isAdmin()?&quot;1–11-sinflar davomat matritsasi&quot;:&quot;sizga biriktirilgan sinflar&quot;)+&#x27;&lt;/h3&gt;&lt;input type=&quot;date&quot; value=&quot;&#x27;+date+&#x27;&quot; onchange=&quot;date=this.value;render()&quot; class=&quot;h-9 px-3 rounded-xl border border-slate-300 text-xs font-mono&quot;&gt;&lt;/div&gt;&lt;div class=&quot;grid sm:grid-cols-2 xl:grid-cols-3 gap-4&quot;&gt;&#x27;;
+  list.forEach(function(c){
+    var st=data.students.filter(function(s){return s.classid===c.id;}), cn=counts(st,date);
+    var r=st.length?Math.round((cn.present+cn.late)/st.length*100):100; if(cn.unmarked===st.length) r=100;
+    var hr=data.users.filter(function(u){return u.id===c.homeroomid;})[0];
+    h+=&#x27;&lt;div class=&quot;border border-slate-200 rounded-2xl p-4&quot;&gt;&lt;div class=&quot;flex justify-between items-start&quot;&gt;&lt;div class=&quot;flex gap-3 items-center&quot;&gt;&lt;div class=&quot;w-12 h-12 rounded-2xl bg-blue-50 text-[#1e3a8a] font-extrabold flex items-center justify-center border border-blue-200&quot;&gt;&#x27;+c.name+&#x27;&lt;/div&gt;&lt;div&gt;&lt;div class=&quot;font-bold text-sm&quot;&gt;&#x27;+c.name+&#x27; sinf&lt;/div&gt;&lt;div class=&quot;text-[11px] text-slate-500&quot;&gt;&#x27;+c.room+&#x27; • &#x27;+c.shift+&#x27; • &#x27;+st.length+&#x27; o‘quvchi&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;text-xs font-bold px-2 py-1 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200&quot;&gt;&#x27;+r+&#x27;%&lt;/span&gt;&lt;/div&gt;&#x27;
+      +(hr?&#x27;&lt;div class=&quot;mt-3 flex items-center gap-2 bg-slate-50 border border-slate-100 rounded-xl p-2&quot;&gt;&lt;img src=&quot;&#x27;+esc(hr.avatarurl)+&#x27;&quot; alt=&quot;&#x27;+esc(hr.name)+&#x27;&quot; loading=&quot;lazy&quot; class=&quot;w-8 h-8 rounded-lg object-cover&quot;&gt;&lt;div&gt;&lt;div class=&quot;text-[10px] font-bold text-teal-700 uppercase&quot;&gt;sinf rahbari&lt;/div&gt;&lt;div class=&quot;text-xs font-bold truncate&quot;&gt;&#x27;+esc(hr.name)+&#x27;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&#x27;:&#x27;&#x27;)
+      +&#x27;&lt;div class=&quot;mt-3 text-[11px] text-slate-600 flex justify-between&quot;&gt;&lt;span&gt;keldi: &lt;b class=&quot;text-emerald-700&quot;&gt;&#x27;+cn.present+&#x27;&lt;/b&gt;&lt;/span&gt;&lt;span&gt;kelmadi: &lt;b class=&quot;text-red-600&quot;&gt;&#x27;+cn.absent+&#x27;&lt;/b&gt;&lt;/span&gt;&lt;span&gt;sababli: &lt;b class=&quot;text-amber-600&quot;&gt;&#x27;+cn.excused+&#x27;&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&#x27;
+      +&#x27;&lt;button onclick=&quot;openJournal(&#x27;+c.id+&#x27;)&quot; class=&quot;mt-3 w-full py-2.5 rounded-xl bg-[#1e3a8a] hover:bg-[#172e6e] text-white text-xs font-bold&quot;&gt;davomat qilish →&lt;/button&gt;&lt;/div&gt;&#x27;;
+  });
+  return h+&#x27;&lt;/div&gt;&lt;/div&gt;&#x27;;
+}
+function kpi(t,v,s){ return &#x27;&lt;div class=&quot;bg-white rounded-2xl border border-slate-200 p-4&quot;&gt;&lt;div class=&quot;text-[11px] font-bold text-slate-500 uppercase&quot;&gt;&#x27;+t+&#x27;&lt;/div&gt;&lt;div class=&quot;text-2xl font-extrabold font-mono mt-1&quot;&gt;&#x27;+v+&#x27;&lt;/div&gt;&lt;div class=&quot;text-[11px] text-slate-500 mt-1&quot;&gt;&#x27;+s+&#x27;&lt;/div&gt;&lt;/div&gt;&#x27;; }
+/* ============ davomat ============ */
+function openJournal(id){ clsid=id; tab=&quot;attendance&quot;; draft={}; render(); }
+function viewAttendance(){
+  var list=myClasses();
+  if(!list.length) return &#x27;&lt;div class=&quot;bg-white rounded-2xl border border-amber-200 p-8 text-center&quot;&gt;&lt;div class=&quot;text-3xl&quot;&gt;⚠️&lt;/div&gt;&lt;h3 class=&quot;font-bold mt-2&quot;&gt;sizga hali sinf biriktirilmagan&lt;/h3&gt;&lt;p class=&quot;text-xs text-slate-600 mt-1&quot;&gt;ustozlar faqat administrator biriktirgan sinflarga davomat qiladi.&lt;/p&gt;&lt;/div&gt;&#x27;;
+  var c = list.filter(function(x){return x.id===clsid;})[0] || list[0]; clsid=c.id;
+  var st=data.students.filter(function(s){return s.classid===c.id;});
+  st.forEach(function(s){ if(!draft[s.id]){ var r=recFor(date,s.id); draft[s.id]={status:r&amp;&amp;r.status?r.status:&quot;present&quot;,note:r?r.note:&quot;&quot;}; } });
+  var h=&#x27;&lt;div class=&quot;bg-white rounded-2xl border border-slate-200 p-5 mb-5&quot;&gt;&lt;div class=&quot;flex flex-wrap items-center justify-between gap-3&quot;&gt;&lt;h3 class=&quot;font-bold&quot;&gt;kunlik davomat jurnali — &#x27;+date+&#x27;&lt;/h3&gt;&lt;div class=&quot;flex flex-wrap gap-2 items-center&quot;&gt;&lt;input type=&quot;date&quot; value=&quot;&#x27;+date+&#x27;&quot; onchange=&quot;date=this.value;draft={};render()&quot; class=&quot;h-9 px-3 rounded-xl border border-slate-300 text-xs font-mono&quot;&gt;&lt;button onclick=&quot;allPresent()&quot; class=&quot;px-3 h-9 rounded-xl bg-slate-100 text-xs font-bold&quot;&gt;hammasi keldi&lt;/button&gt;&lt;button onclick=&quot;saveAttendance()&quot; class=&quot;px-4 h-9 rounded-xl bg-[#1e3a8a] text-white text-xs font-bold&quot;&gt;saqlash&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;flex flex-wrap gap-2 mt-4&quot;&gt;&#x27;;
+  list.forEach(function(x){ h+=&#x27;&lt;button onclick=&quot;clsid=&#x27;+x.id+&#x27;;draft={};render()&quot; class=&quot;px-3 py-2 rounded-xl text-xs font-bold border &#x27;+(x.id===c.id?&#x27;bg-[#1e3a8a] text-white border-[#1e3a8a]&#x27;:&#x27;bg-white border-slate-200 text-slate-700&#x27;)+&#x27;&quot;&gt;&#x27;+x.name+&#x27; sinf&lt;/button&gt;&#x27;; });
+  h+=&#x27;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;bg-white rounded-2xl border border-slate-200 overflow-hidden&quot;&gt;&lt;div class=&quot;p-4 border-b border-slate-200 font-bold text-sm&quot;&gt;&#x27;+c.name+&#x27; sinf — &#x27;+st.length+&#x27; nafar o‘quvchi &lt;span class=&quot;text-xs font-normal text-slate-500&quot;&gt;(sinf rahbari: &#x27;+esc((data.users.filter(function(u){return u.id===c.homeroomid;})[0]||{}).name||&quot;biriktirilmagan&quot;)+&#x27;)&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;overflow-x-auto&quot;&gt;&lt;table class=&quot;w-full text-left&quot;&gt;&lt;thead class=&quot;bg-slate-50 text-[11px] uppercase text-slate-500&quot;&gt;&lt;tr&gt;&lt;th class=&quot;py-3 px-4&quot;&gt;#&lt;/th&gt;&lt;th class=&quot;py-3 px-4&quot;&gt;o‘quvchi&lt;/th&gt;&lt;th class=&quot;py-3 px-4&quot;&gt;telefon&lt;/th&gt;&lt;th class=&quot;py-3 px-4&quot;&gt;holat&lt;/th&gt;&lt;th class=&quot;py-3 px-4&quot;&gt;izoh&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody class=&quot;divide-y divide-slate-100 text-sm&quot;&gt;&#x27;;
+  st.forEach(function(s,i){
+    var d=draft[s.id];
+    h+=&#x27;&lt;tr&gt;&lt;td class=&quot;py-3 px-4 text-xs text-slate-500&quot;&gt;&#x27;+(i+1)+&#x27;&lt;/td&gt;&lt;td class=&quot;py-3 px-4 font-semibold&quot;&gt;&#x27;+esc(s.fullname)+&#x27;&lt;div class=&quot;text-[11px] text-slate-500&quot;&gt;&#x27;+s.gender+&#x27; • &#x27;+s.year+&#x27;-yil&lt;/div&gt;&lt;/td&gt;&lt;td class=&quot;py-3 px-4 text-xs font-mono text-slate-600 whitespace-nowrap&quot;&gt;&#x27;+s.parentphone+&#x27;&lt;/td&gt;&lt;td class=&quot;py-3 px-4&quot;&gt;&lt;div class=&quot;flex flex-wrap gap-1.5&quot;&gt;&#x27;;
+    Object.keys(attStatusMap).forEach(function(k){ h+=&#x27;&lt;button onclick=&quot;setStatus(&#x27;+s.id+&#x27;,\&#x27;&#x27;+k+&#x27;\&#x27;)&quot; class=&quot;px-2.5 py-1.5 rounded-lg text-[11px] font-bold &#x27;+(d.status===k?attStatusMap[k].cls+&#x27; text-white&#x27;:&#x27;bg-slate-100 text-slate-600&#x27;)+&#x27;&quot;&gt;&#x27;+attStatusMap[k].label+&#x27;&lt;/button&gt;&#x27;; });
+    h+=&#x27;&lt;/div&gt;&lt;/td&gt;&lt;td class=&quot;py-3 px-4&quot;&gt;&lt;input value=&quot;&#x27;+esc(d.note||&quot;&quot;)+&#x27;&quot; oninput=&quot;setNote(&#x27;+s.id+&#x27;,this.value)&quot; placeholder=&quot;izoh...&quot; class=&quot;h-8 px-2 rounded-lg border border-slate-200 text-xs w-full min-w-[130px]&quot;&gt;&lt;/td&gt;&lt;/tr&gt;&#x27;;
+  });
+  return h+&#x27;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;&lt;div class=&quot;p-4 bg-slate-50 border-t border-slate-200 flex justify-between items-center gap-3 flex-wrap&quot;&gt;&lt;span class=&quot;text-xs text-slate-600&quot;&gt;&#x27;+c.name+&#x27; • &#x27;+date+&#x27; • &#x27;+esc(user.name)+&#x27;&lt;/span&gt;&lt;button onclick=&quot;saveAttendance()&quot; class=&quot;px-5 py-2.5 rounded-xl bg-[#1e3a8a] text-white text-xs font-bold&quot;&gt;davomatni saqlash&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&#x27;;
+}
+function setStatus(id,k){ draft[id]={status:k,note:(draft[id]||{}).note||&quot;&quot;}; render(); }
+function setNote(id,v){ draft[id]={status:(draft[id]||{}).status||&quot;present&quot;,note:v}; }
+function allPresent(){ var c=data.classes.filter(function(x){return x.id===clsid;})[0]; if(!c) return; data.students.filter(function(s){return s.classid===c.id;}).forEach(function(s){ draft[s.id]={status:&quot;present&quot;,note:&quot;&quot;}; }); render(); }
+function saveAttendance(){
+  if(!data.attendance[date]) data.attendance[date]={};
+  var saved=0;
+  Object.keys(draft).forEach(function(id){ data.attendance[date][id]={status:draft[id].status,note:draft[id].note||&quot;&quot;}; saved++; });
+  save(); toast(&quot;davomat saqlandi (&quot;+saved+&quot; nafar o‘quvchi)&quot;); render();
+}
+/* ============ sinflar ============ */
+function viewClasses(){
+  var h=&#x27;&lt;div class=&quot;bg-white rounded-2xl border border-slate-200 p-5 mb-5&quot;&gt;&lt;h3 class=&quot;font-bold&quot;&gt;1–11-sinflar tarkibi&lt;/h3&gt;&lt;div class=&quot;grid grid-cols-3 sm:grid-cols-6 lg:grid-cols-12 gap-2 mt-3&quot;&gt;&#x27;;
+  for(var g=1;g&lt;=11;g++){
+    var cs=data.classes.filter(function(c){return c.grade===g;});
+    var n=data.students.filter(function(s){return cs.some(function(c){return c.id===s.classid;});}).length;
+    h+=&#x27;&lt;div class=&quot;border border-slate-200 rounded-xl p-2 text-center&quot;&gt;&lt;div class=&quot;text-xs font-extrabold&quot;&gt;&#x27;+g+&#x27;-sinf&lt;/div&gt;&lt;div class=&quot;text-[10px] text-teal-700 font-bold&quot;&gt;&#x27;+cs.length+&#x27; sinf&lt;/div&gt;&lt;div class=&quot;text-[10px] text-slate-500&quot;&gt;&#x27;+n+&#x27; o‘quvchi&lt;/div&gt;&lt;/div&gt;&#x27;;
+  }
+  h+=&#x27;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;grid lg:grid-cols-2 gap-4&quot;&gt;&#x27;;
+  data.classes.forEach(function(c){
+    var st=data.students.filter(function(s){return s.classid===c.id;});
+    var hr=data.users.filter(function(u){return u.id===c.homeroomid;})[0];
+    h+=&#x27;&lt;div class=&quot;bg-white rounded-2xl border border-slate-200 p-4&quot;&gt;&lt;div class=&quot;flex justify-between items-center gap-2&quot;&gt;&lt;div class=&quot;font-bold&quot;&gt;&#x27;+c.name+&#x27; sinf &lt;span class=&quot;text-xs text-slate-500 font-normal&quot;&gt;(&#x27;+c.room+&#x27;, &#x27;+c.shift+&#x27;)&lt;/span&gt;&lt;/div&gt;&lt;span class=&quot;text-xs font-bold bg-blue-50 text-[#1e3a8a] px-2 py-1 rounded-lg whitespace-nowrap&quot;&gt;&#x27;+st.length+&#x27; o‘quvchi&lt;/span&gt;&lt;/div&gt;&#x27;
+     +&#x27;&lt;div class=&quot;text-xs text-slate-600 mt-1&quot;&gt;sinf rahbari: &lt;b&gt;&#x27;+esc(hr?hr.name:&quot;biriktirilmagan&quot;)+&#x27;&lt;/b&gt;&lt;/div&gt;&#x27;
+     +&#x27;&lt;div class=&quot;text-[11px] text-slate-500 mt-2 leading-relaxed&quot;&gt;&#x27;+st.map(function(s){return esc(s.fullname);}).join(&quot;, &quot;)+&#x27;&lt;/div&gt;&#x27;
+     +(isAdmin()?&#x27;&lt;div class=&quot;flex flex-wrap gap-2 mt-3&quot;&gt;&lt;button onclick=&quot;openClassStudents(&#x27;+c.id+&#x27;)&quot; class=&quot;px-3 h-9 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold&quot;&gt;👥 o‘quvchilarni boshqarish&lt;/button&gt;&lt;button onclick=&quot;openStudentModal(&#x27;+c.id+&#x27;)&quot; class=&quot;px-3 h-9 rounded-lg bg-[#1e3a8a] text-white text-xs font-bold&quot;&gt;+ o‘quvchi&lt;/button&gt;&lt;button onclick=&quot;openClassModal(&#x27;+c.id+&#x27;)&quot; class=&quot;px-3 h-9 rounded-lg bg-blue-50 text-[#1e3a8a] text-xs font-bold&quot;&gt;✏️ tahrirlash&lt;/button&gt;&lt;button onclick=&quot;deleteClass(&#x27;+c.id+&#x27;)&quot; class=&quot;px-3 h-9 rounded-lg bg-red-50 text-red-700 text-xs font-bold&quot;&gt;🗑 o‘chirish&lt;/button&gt;&lt;/div&gt;&#x27;:&#x27;&#x27;)
+     +&#x27;&lt;/div&gt;&#x27;;
+  });
+  h+=&#x27;&lt;/div&gt;&#x27;;
+  if(isAdmin()){
+    h+=&#x27;&lt;div class=&quot;bg-white rounded-2xl border border-slate-200 p-5 mt-4&quot;&gt;&lt;h4 class=&quot;font-bold text-sm mb-3&quot;&gt;yangi sinf ochish (1–11)&lt;/h4&gt;&lt;div class=&quot;flex flex-wrap gap-2&quot;&gt;&lt;select id=&quot;ng&quot; class=&quot;h-10 px-3 rounded-xl border border-slate-300 text-sm&quot;&gt;&#x27;;
+    for(var g2=1;g2&lt;=11;g2++) h+=&#x27;&lt;option value=&quot;&#x27;+g2+&#x27;&quot;&gt;&#x27;+g2+&#x27;-sinf&lt;/option&gt;&#x27;;
+    h+=&#x27;&lt;/select&gt;&lt;input id=&quot;nsec&quot; placeholder=&quot;harf (a, b, ...)&quot; class=&quot;h-10 px-3 rounded-xl border border-slate-300 text-sm w-40&quot;&gt;&lt;input id=&quot;nroom&quot; placeholder=&quot;xona&quot; class=&quot;h-10 px-3 rounded-xl border border-slate-300 text-sm w-32&quot;&gt;&lt;button onclick=&quot;addClass()&quot; class=&quot;h-10 px-4 rounded-xl bg-[#1e3a8a] text-white text-xs font-bold&quot;&gt;+ sinf qo‘shish&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&#x27;;
+  }
+  return h;
+}
+function addClass(){
+  if(!isAdmin()){ toast(&quot;faqat administrator qo‘sha oladi&quot;); return; }
+  var g=+document.getElementById(&quot;ng&quot;).value;
+  var sec=(document.getElementById(&quot;nsec&quot;).value||&quot;&quot;).trim().toLowerCase();
+  var room=(document.getElementById(&quot;nroom&quot;).value||&quot;&quot;).trim();
+  if(!sec){ toast(&quot;sinf harfini kiriting&quot;); return; }
+  if(data.classes.some(function(c){return c.grade===g&amp;&amp;c.section===sec;})){ toast(&quot;bu sinf allaqachon mavjud&quot;); return; }
+  data.classes.push({id:Date.now(),grade:g,section:sec,name:g+&quot;-&quot;+sec,room:room||&quot;—&quot;,shift:&quot;1-smena&quot;,homeroomid:null});
+  save(); toast(g+&quot;-&quot;+sec+&quot; sinf ochildi&quot;); render();
+}
+/* ---- oynalar: sinf / o‘quvchi ---- */
+function fld(label,id,val,type){
+  return &#x27;&lt;div&gt;&lt;label class=&quot;block text-[11px] font-bold text-slate-600 mb-1&quot;&gt;&#x27;+label+&#x27;&lt;/label&gt;&lt;input id=&quot;&#x27;+id+&#x27;&quot; type=&quot;&#x27;+(type||&quot;text&quot;)+&#x27;&quot; value=&quot;&#x27;+esc(val==null?&quot;&quot;:val)+&#x27;&quot; class=&quot;w-full h-10 px-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#1e3a8a]&quot;&gt;&lt;/div&gt;&#x27;;
+}
+function sel(label,id,options,val){
+  var h=&#x27;&lt;div&gt;&lt;label class=&quot;block text-[11px] font-bold text-slate-600 mb-1&quot;&gt;&#x27;+label+&#x27;&lt;/label&gt;&lt;select id=&quot;&#x27;+id+&#x27;&quot; class=&quot;w-full h-10 px-3 rounded-xl border border-slate-300 text-sm&quot;&gt;&#x27;;
+  options.forEach(function(o){ h+=&#x27;&lt;option value=&quot;&#x27;+esc(o[0])+&#x27;&quot;&#x27;+(String(o[0])===String(val)?&quot; selected&quot;:&quot;&quot;)+&#x27;&gt;&#x27;+esc(o[1])+&#x27;&lt;/option&gt;&#x27;; });
+  return h+&#x27;&lt;/select&gt;&lt;/div&gt;&#x27;;
+}
+function showModal(title,body,foot){
+  document.getElementById(&quot;modaltitle&quot;).textContent=title;
+  document.getElementById(&quot;modalbody&quot;).innerHTML=body;
+  document.getElementById(&quot;modalfoot&quot;).innerHTML=foot;
+  document.getElementById(&quot;modal&quot;).classList.remove(&quot;hide&quot;);
+}
+function closeModal(){ document.getElementById(&quot;modal&quot;).classList.add(&quot;hide&quot;); modalPhoto=&quot;&quot;; }
+function teacherOpts(){ var o=[[0,&quot;biriktirilmagan&quot;]]; data.users.filter(function(u){return u.role===&quot;teacher&quot;;}).forEach(function(t){ o.push([t.id,t.name+&quot; (&quot;+t.subject+&quot;)&quot;]); }); return o; }
+function openClassModal(id){
+  if(!isAdmin()){ toast(&quot;faqat administrator tahrirlashi mumkin&quot;); return; }
+  var c=id?data.classes.filter(function(x){return x.id===id;})[0]:null;
+  var gs=[]; for(var g=1;g&lt;=11;g++) gs.push([g,g+&quot;-sinf&quot;]);
+  var body=&#x27;&lt;div class=&quot;grid grid-cols-2 gap-3&quot;&gt;&#x27;+sel(&quot;sinf&quot;,&quot;cs&quot;,gs,c?c.grade:1)+fld(&quot;harf (a, b, ...)&quot;,&quot;cssec&quot;,c?c.section:&quot;a&quot;)
+    +fld(&quot;xona&quot;,&quot;csroom&quot;,c?c.room:&quot;&quot;)+sel(&quot;smena&quot;,&quot;csshift&quot;,[[1,&quot;1-smena&quot;],[2,&quot;2-smena&quot;]],c&amp;&amp;c.shift===&quot;2-smena&quot;?2:1)+&#x27;&lt;/div&gt;&#x27;
+    +sel(&quot;sinf rahbari&quot;,&quot;csh&quot;,teacherOpts(),c?c.homeroomid:0);
+  showModal(c?c.name+&quot; sinfni tahrirlash&quot;:&quot;yangi sinf&quot;,body,
+    &#x27;&lt;button onclick=&quot;closeModal()&quot; class=&quot;px-4 h-10 rounded-xl bg-slate-100 text-xs font-bold&quot;&gt;bekor qilish&lt;/button&gt;&lt;button onclick=&quot;saveClass(&#x27;+(id||0)+&#x27;)&quot; class=&quot;px-4 h-10 rounded-xl bg-[#1e3a8a] text-white text-xs font-bold&quot;&gt;saqlash&lt;/button&gt;&#x27;);
+}
+function saveClass(id){
+  if(!isAdmin()) return;
+  var g=+document.getElementById(&quot;cs&quot;).value, sec=(document.getElementById(&quot;cssec&quot;).value||&quot;&quot;).trim().toLowerCase();
+  var room=(document.getElementById(&quot;csroom&quot;).value||&quot;&quot;).trim(), shift=+document.getElementById(&quot;csshift&quot;).value, hr=+document.getElementById(&quot;csh&quot;).value;
+  if(!sec){ toast(&quot;sinf harfini kiriting&quot;); return; }
+  if(data.classes.some(function(c){return c.id!==id&amp;&amp;c.grade===g&amp;&amp;c.section===sec;})){ toast(&quot;bunday sinf bor&quot;); return; }
+  var c=id?data.classes.filter(function(x){return x.id===id;})[0]:null;
+  if(!c){ c={id:Date.now()}; data.classes.push(c); }
+  c.grade=g; c.section=sec; c.name=g+&quot;-&quot;+sec; c.room=room||&quot;—&quot;; c.shift=shift===2?&quot;2-smena&quot;:&quot;1-smena&quot;; c.homeroomid=hr||null;
+  if(hr){ data.assignments=data.assignments.filter(function(a){return !(a.type===&quot;sinf_rahbari&quot;&amp;&amp;a.classid===c.id); });
+    data.assignments.push({id:Date.now(),teacherid:hr,classid:c.id,subject:&quot;sinf rahbarligi&quot;,type:&quot;sinf_rahbari&quot;}); }
+  save(); closeModal(); toast(c.name+&quot; sinf saqlandi&quot;); render();
+}
+function deleteClass(id){
+  if(!isAdmin()){ toast(&quot;faqat administrator o‘chiradi&quot;); return; }
+  var c=data.classes.filter(function(x){return x.id===id;})[0]; if(!c) return;
+  if(!confirm(c.name+&quot; sinfni o‘chirishni tasdiqlaysizmi? Undagi o‘quvchilar ham o‘chiriladi.&quot;)) return;
+  var sids=data.students.filter(function(s){return s.classid===id;}).map(function(s){return s.id;});
+  data.students=data.students.filter(function(s){return s.classid!==id;});
+  data.assignments=data.assignments.filter(function(a){return a.classid!==id;});
+  Object.keys(data.attendance).forEach(function(d){ sids.forEach(function(sid){ delete data.attendance[d][sid]; }); });
+  data.classes=data.classes.filter(function(x){return x.id!==id;});
+  if(clsid===id) clsid=null;
+  save(); toast(c.name+&quot; sinf o‘chirildi&quot;); render();
+}
+function openStudentModal(cid,sid){
+  if(!isAdmin()){ toast(&quot;faqat administrator qo‘sha oladi&quot;); return; }
+  var s=sid?data.students.filter(function(x){return x.id===sid;})[0]:null;
+  var cs=[]; data.classes.forEach(function(c){ cs.push([c.id,c.name+&quot; sinf&quot;]); });
+  var body=&#x27;&lt;div class=&quot;grid grid-cols-2 gap-3&quot;&gt;&#x27;+sel(&quot;sinf&quot;,&quot;stc&quot;,cs,cid||(s?s.classid:(cs[0]?cs[0][0]:0)))
+    +fld(&quot;ismi&quot;,&quot;stfirst&quot;,s?(s.fullname.split(&quot; &quot;)[1]||&quot;&quot;):&quot;&quot;)
+    +fld(&quot;familiyasi&quot;,&quot;stlast&quot;,s?(s.fullname.split(&quot; &quot;)[0]||&quot;&quot;):&quot;&quot;)
+    +fld(&quot;otasining ismi&quot;,&quot;stfather&quot;,s?(s.father||&quot;&quot;):&quot;&quot;)
+    +fld(&quot;onasining ismi&quot;,&quot;stmother&quot;,s?(s.mother||&quot;&quot;):&quot;&quot;)
+    +fld(&quot;telefon&quot;,&quot;stphone&quot;,s?s.parentphone:&quot;+998 90 &quot;)
+    +sel(&quot;jinsi&quot;,&quot;stgender&quot;,[[1,&quot;o‘g‘il&quot;],[2,&quot;qiz&quot;]],s&amp;&amp;s.gender===&quot;qiz&quot;?2:1)+&#x27;&lt;/div&gt;&#x27;;
+  showModal(s?&quot;o‘quvchini tahrirlash&quot;:&quot;yangi o‘quvchi qo‘shish&quot;,body,
+    &#x27;&lt;button onclick=&quot;closeModal()&quot; class=&quot;px-4 h-10 rounded-xl bg-slate-100 text-xs font-bold&quot;&gt;bekor qilish&lt;/button&gt;&lt;button onclick=&quot;saveStudent(&#x27;+(sid||0)+&#x27;)&quot; class=&quot;px-4 h-10 rounded-xl bg-[#1e3a8a] text-white text-xs font-bold&quot;&gt;saqlash&lt;/button&gt;&#x27;);
+}
+function saveStudent(sid){
+  if(!isAdmin()) return;
+  var c=+document.getElementById(&quot;stc&quot;).value;
+  var last=(document.getElementById(&quot;stlast&quot;).value||&quot;&quot;).trim(), first=(document.getElementById(&quot;stfirst&quot;).value||&quot;&quot;).trim();
+  var father=(document.getElementById(&quot;stfather&quot;).value||&quot;&quot;).trim(), mother=(document.getElementById(&quot;stmother&quot;).value||&quot;&quot;).trim();
+  if(!first||!last){ toast(&quot;ism va familiyani kiriting&quot;); return; }
+  var s=sid?data.students.filter(function(x){return x.id===sid;})[0]:null;
+  if(!s){ s={id:Date.now()}; data.students.push(s); }
+  s.classid=c; s.fullname=last+&quot; &quot;+first+(father?&quot; &quot;+father:&quot;&quot;); s.father=father; s.mother=mother;
+  s.parentphone=(document.getElementById(&quot;stphone&quot;).value||&quot;&quot;).trim()||&quot;—&quot;;
+  s.gender=+document.getElementById(&quot;stgender&quot;).value===2?&quot;qiz&quot;:&quot;o‘g‘il&quot;; s.year=s.year||2013;
+  save(); closeModal(); toast(s.fullname+&quot; saqlandi&quot;); render();
+}
+function deleteStudent(sid){
+  if(!isAdmin()) return;
+  var s=data.students.filter(function(x){return x.id===sid;})[0]; if(!s||!confirm(s.fullname+&quot; ni o‘chirishni tasdiqlaysizmi?&quot;)) return;
+  data.students=data.students.filter(function(x){return x.id!==sid;});
+  Object.keys(data.attendance).forEach(function(d){ delete data.attendance[d][sid]; });
+  save(); closeModal(); toast(s.fullname+&quot; o‘chirildi&quot;); render();
+}
+function openClassStudents(cid){
+  if(!isAdmin()) return;
+  var c=data.classes.filter(function(x){return x.id===cid;})[0]; if(!c) return;
+  var st=data.students.filter(function(s){return s.classid===cid;});
+  var body=&#x27;&lt;div class=&quot;text-xs text-slate-500 mb-2&quot;&gt;&#x27;+c.name+&#x27; sinf — &#x27;+st.length+&#x27; nafar o‘quvchi&lt;/div&gt;&#x27;+(st.length?&#x27;&lt;div class=&quot;space-y-1.5&quot;&gt;&#x27;+st.map(function(s){
+    return &#x27;&lt;div class=&quot;flex items-center justify-between gap-2 border border-slate-200 rounded-xl p-2&quot;&gt;&lt;div class=&quot;min-w-0&quot;&gt;&lt;div class=&quot;text-xs font-bold truncate&quot;&gt;&#x27;+esc(s.fullname)+&#x27;&lt;/div&gt;&lt;div class=&quot;text-[10px] text-slate-500&quot;&gt;&#x27;+esc(s.father||&quot;—&quot;)+&#x27; / &#x27;+esc(s.mother||&quot;—&quot;)+&#x27; • &#x27;+esc(s.parentphone||&quot;—&quot;)+&#x27;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;flex gap-1 shrink-0&quot;&gt;&lt;button onclick=&quot;openStudentModal(&#x27;+cid+&#x27;,&#x27;+s.id+&#x27;)&quot; class=&quot;px-2 py-1 rounded-lg bg-blue-50 text-[#1e3a8a] text-[11px] font-bold&quot;&gt;tahrir&lt;/button&gt;&lt;button onclick=&quot;deleteStudent(&#x27;+s.id+&#x27;)&quot; class=&quot;px-2 py-1 rounded-lg bg-red-50 text-red-700 text-[11px] font-bold&quot;&gt;o‘chir&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&#x27;;
+  }).join(&quot;&quot;)+&#x27;&lt;/div&gt;&#x27;:&#x27;&lt;div class=&quot;text-xs text-amber-600&quot;&gt;bu sinfda o‘quvchi yo‘q&lt;/div&gt;&#x27;);
+  showModal(c.name+&quot; sinf o‘quvchilari&quot;,body,&#x27;&lt;button onclick=&quot;closeModal()&quot; class=&quot;px-4 h-10 rounded-xl bg-slate-100 text-xs font-bold&quot;&gt;yopish&lt;/button&gt;&lt;button onclick=&quot;closeModal();openStudentModal(&#x27;+cid+&#x27;)&quot; class=&quot;px-4 h-10 rounded-xl bg-[#1e3a8a] text-white text-xs font-bold&quot;&gt;+ qo‘shish&lt;/button&gt;&#x27;);
+}
+function addStudent(cid){ openStudentModal(cid); }
+/* ============ ustozlar ============ */
+function viewTeachers(){
+  var h=&#x27;&lt;div class=&quot;bg-white rounded-2xl border border-slate-200 p-5 mb-5 flex justify-between items-center flex-wrap gap-3&quot;&gt;&lt;div&gt;&lt;h3 class=&quot;font-bold&quot;&gt;o‘qituvchilar rasmlari va maʼlumotlari&lt;/h3&gt;&lt;p class=&quot;text-xs text-slate-500&quot;&gt;ustozlar soni: &#x27;+data.users.filter(function(u){return u.role===&quot;teacher&quot;;}).length+&#x27; nafar&lt;/p&gt;&lt;/div&gt;&#x27;+(isAdmin()?&#x27;&lt;button onclick=&quot;openTeacherModal()&quot; class=&quot;px-4 py-2.5 rounded-xl bg-[#1e3a8a] text-white text-xs font-bold&quot;&gt;+ ustoz qo‘shish&lt;/button&gt;&#x27;:&#x27;&#x27;)+&#x27;&lt;/div&gt;&lt;div class=&quot;grid md:grid-cols-2 xl:grid-cols-3 gap-4&quot;&gt;&#x27;;
+  data.users.filter(function(u){return u.role===&quot;teacher&quot;;}).forEach(function(t){
+    var hr=data.classes.filter(function(c){return c.homeroomid===t.id;}).map(function(c){return c.name;});
+    var asg=data.assignments.filter(function(a){return a.teacherid===t.id;}).map(function(a){return data.classes.filter(function(c){return c.id===a.classid;}).map(function(c){return c.name;})[0];});
+    var all={}; hr.concat(asg).forEach(function(x){ if(x) all[x]=1; });
+    h+=&#x27;&lt;div class=&quot;bg-white rounded-2xl border border-slate-200 p-4&quot;&gt;&lt;div class=&quot;flex gap-3&quot;&gt;&lt;img src=&quot;&#x27;+esc(t.avatarurl)+&#x27;&quot; alt=&quot;&#x27;+esc(t.name)+&#x27;&quot; loading=&quot;lazy&quot; class=&quot;w-20 h-20 rounded-2xl object-cover border-2 border-slate-200&quot;&gt;&lt;div class=&quot;min-w-0&quot;&gt;&lt;div class=&quot;text-[11px] font-bold bg-blue-50 text-[#1e3a8a] px-2 py-0.5 rounded inline-block&quot;&gt;&#x27;+esc(t.subject)+&#x27;&lt;/div&gt;&lt;div class=&quot;font-bold text-sm mt-1&quot;&gt;&#x27;+esc(t.name)+&#x27;&lt;/div&gt;&lt;div class=&quot;text-[11px] text-teal-700 mt-0.5&quot;&gt;&#x27;+esc(t.qualification)+&#x27; • &#x27;+t.experience+&#x27; yil&lt;/div&gt;&lt;div class=&quot;text-[11px] text-slate-600 mt-1 font-mono&quot;&gt;&#x27;+esc(t.phone)+&#x27;&lt;/div&gt;&lt;div class=&quot;text-[11px] text-slate-500 truncate&quot;&gt;&#x27;+esc(t.email)+&#x27;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;mt-3 pt-3 border-t border-slate-100 text-xs&quot;&gt;&lt;b class=&quot;text-slate-500 text-[11px] uppercase&quot;&gt;sinflar:&lt;/b&gt; &#x27;+(Object.keys(all).length?Object.keys(all).map(function(n){return &#x27;&lt;span class=&quot;inline-block bg-slate-100 rounded px-2 py-0.5 mr-1 mt-1 text-[11px]&quot;&gt;&#x27;+esc(n)+&#x27;&lt;/span&gt;&#x27;;}).join(&quot;&quot;):&#x27;&lt;span class=&quot;text-amber-600&quot;&gt;biriktirilmagan&lt;/span&gt;&#x27;)+&#x27;&lt;/div&gt;&#x27;
+     +(isAdmin()?&#x27;&lt;div class=&quot;flex gap-2 mt-3&quot;&gt;&lt;button onclick=&quot;openTeacherModal(&#x27;+t.id+&#x27;)&quot; class=&quot;flex-1 py-2 rounded-lg bg-blue-50 text-[#1e3a8a] text-[11px] font-bold&quot;&gt;✏️ tahrirlash&lt;/button&gt;&lt;button onclick=&quot;deleteTeacher(&#x27;+t.id+&#x27;)&quot; class=&quot;flex-1 py-2 rounded-lg bg-red-50 text-red-700 text-[11px] font-bold&quot;&gt;🗑 o‘chirish&lt;/button&gt;&lt;/div&gt;&#x27;:&#x27;&#x27;)
+     +&#x27;&lt;/div&gt;&#x27;;
+  });
+  return h+&#x27;&lt;/div&gt;&#x27;;
+}
+var modalPhoto=&quot;&quot;;
+function addTeacher(){ openTeacherModal(); }
+function onPhotoFile(inp){
+  var f=inp.files&amp;&amp;inp.files[0]; if(!f) return;
+  if(f.size&gt;3*1024*1024){ toast(&quot;rasm 3 MB dan kichik bo‘lishi kerak&quot;); return; }
+  var r=new FileReader();
+  r.onload=function(){ modalPhoto=String(r.result); var p=document.getElementById(&quot;tprev&quot;); if(p) p.src=modalPhoto; };
+  r.readAsDataURL(f);
+}
+function openTeacherModal(id){
+  if(!isAdmin()){ toast(&quot;faqat administrator qo‘sha oladi&quot;); return; }
+  var t=id?data.users.filter(function(u){return u.id===id;})[0]:null;
+  modalPhoto=&quot;&quot;;
+  var hr=0; if(t) { var c0=data.classes.filter(function(c){return c.homeroomid===t.id;})[0]; if(c0) hr=c0.id; }
+  var body=&#x27;&lt;div class=&quot;flex gap-3 items-start&quot;&gt;&lt;img id=&quot;tprev&quot; src=&quot;&#x27;+esc(t?t.avatarurl:portraits[0])+&#x27;&quot; class=&quot;w-20 h-20 rounded-2xl object-cover border-2 border-slate-200&quot;&gt;&lt;div class=&quot;flex-1 space-y-2&quot;&gt;&#x27;
+    +fld(&quot;ism-familiya&quot;,&quot;tfio&quot;,t?t.name:&quot;&quot;)
+    +fld(&quot;fan&quot;,&quot;tsubj&quot;,t?t.subject:&quot;&quot;)
+    +&#x27;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;grid grid-cols-2 gap-3&quot;&gt;&#x27;
+    +fld(&quot;email&quot;,&quot;temail&quot;,t?t.email:&quot;ustoz&quot;+Math.floor(Math.random()*900+100)+&quot;@maktab.uz&quot;,&quot;email&quot;)
+    +fld(&quot;telefon&quot;,&quot;tphone&quot;,t?t.phone:&quot;+998 90 &quot;)
+    +fld(&quot;malaka&quot;,&quot;tqual&quot;,t?t.qualification:&quot;oliy toifali o‘qituvchi&quot;)
+    +fld(&quot;tajriba (yil)&quot;,&quot;texp&quot;,t?t.experience:5,&quot;number&quot;)
+    +&#x27;&lt;/div&gt;&lt;div&gt;&lt;label class=&quot;block text-[11px] font-bold text-slate-600 mb-1&quot;&gt;rasim URL (ixtiyoriy)&lt;/label&gt;&lt;input id=&quot;tphoto&quot; type=&quot;text&quot; value=&quot;&#x27;+esc(t&amp;&amp;/^https?:|^data:/.test(t.avatarurl)?t.avatarurl:&quot;&quot;)+&#x27;&quot; placeholder=&quot;https://... yoki bo‘sh qoldiring&quot; class=&quot;w-full h-10 px-3 rounded-xl border border-slate-300 text-sm&quot;&gt;&lt;/div&gt;&#x27;
+    +&#x27;&lt;div&gt;&lt;label class=&quot;block text-[11px] font-bold text-slate-600 mb-1&quot;&gt;yoki rasim faylini tanlang (kompyuter/JPG/PNG)&lt;/label&gt;&lt;input type=&quot;file&quot; accept=&quot;image/*&quot; onchange=&quot;onPhotoFile(this)&quot; class=&quot;w-full text-xs&quot;&gt;&lt;/div&gt;&#x27;
+    +sel(&quot;sinf rahbari sifatida biriktirish&quot;,&quot;thr&quot;,teacherOpts(),hr);
+  showModal(t?t.name+&quot; — tahrirlash&quot;:&quot;yangi ustoz qo‘shish&quot;,body,
+    &#x27;&lt;button onclick=&quot;closeModal()&quot; class=&quot;px-4 h-10 rounded-xl bg-slate-100 text-xs font-bold&quot;&gt;bekor qilish&lt;/button&gt;&lt;button onclick=&quot;saveTeacher(&#x27;+(id||0)+&#x27;)&quot; class=&quot;px-4 h-10 rounded-xl bg-[#1e3a8a] text-white text-xs font-bold&quot;&gt;saqlash&lt;/button&gt;&#x27;);
+}
+function saveTeacher(id){
+  if(!isAdmin()) return;
+  var name=(document.getElementById(&quot;tfio&quot;).value||&quot;&quot;).trim();
+  var subj=(document.getElementById(&quot;tsubj&quot;).value||&quot;&quot;).trim()||&quot;umumiy fan&quot;;
+  var email=(document.getElementById(&quot;temail&quot;).value||&quot;&quot;).trim().toLowerCase();
+  if(!name||!email){ toast(&quot;ism va email shart&quot;); return; }
+  if(data.users.some(function(u){return u.id!==id&amp;&amp;u.email.toLowerCase()===email;})){ toast(&quot;bu email allaqachon bor&quot;); return; }
+  var photoURL=(document.getElementById(&quot;tphoto&quot;).value||&quot;&quot;).trim();
+  var avatar=modalPhoto||photoURL||portraits[Math.floor(Math.random()*portraits.length)];
+  var t=id?data.users.filter(function(u){return u.id===id;})[0]:null;
+  if(!t){ t={id:Date.now(),password:&quot;ustoz123&quot;,role:&quot;teacher&quot;}; data.users.push(t); }
+  t.name=name; t.subject=subj; t.email=email; t.phone=(document.getElementById(&quot;tphone&quot;).value||&quot;&quot;).trim()||&quot;—&quot;;
+  t.qualification=(document.getElementById(&quot;tqual&quot;).value||&quot;&quot;).trim()||&quot;oliy toifali o‘qituvchi&quot;;
+  t.experience=+document.getElementById(&quot;texp&quot;).value||0; t.avatarurl=avatar;
+  var hr=+document.getElementById(&quot;thr&quot;).value;
+  data.classes.forEach(function(c){ if(c.homeroomid===t.id&amp;&amp;c.id!==hr) c.homeroomid=null; });
+  data.assignments=data.assignments.filter(function(a){return !(a.type===&quot;sinf_rahbari&quot;&amp;&amp;a.teacherid===t.id);});
+  if(hr){ data.classes.forEach(function(c){ if(c.id===hr) c.homeroomid=t.id; });
+    data.assignments.push({id:Date.now(),teacherid:t.id,classid:hr,subject:&quot;sinf rahbarligi&quot;,type:&quot;sinf_rahbari&quot;}); }
+  save(); closeModal(); toast(name+&quot; saqlandi&quot;); render();
+}
+function deleteTeacher(id){
+  if(!isAdmin()) return;
+  var t=data.users.filter(function(u){return u.id===id;})[0]; if(!t||!confirm(t.name+&quot; ni o‘chirishni tasdiqlaysizmi?&quot;)) return;
+  data.users=data.users.filter(function(u){return u.id!==id;});
+  data.assignments=data.assignments.filter(function(a){return a.teacherid!==id;});
+  data.classes.forEach(function(c){ if(c.homeroomid===id) c.homeroomid=null; });
+  save(); toast(t.name+&quot; o‘chirildi&quot;); render();
+}
+/* ============ admin ============ */
+function viewAdmin(){
+  if(!isAdmin()) return &#x27;&lt;div class=&quot;bg-white rounded-2xl border border-amber-200 p-8&quot;&gt;&lt;h3 class=&quot;text-lg font-bold&quot;&gt;administrator bo‘limi yopiq&lt;/h3&gt;&lt;p class=&quot;text-xs text-slate-600 mt-2&quot;&gt;bu bo‘lim faqat &lt;b&gt;&#x27;+admin_email+&#x27;&lt;/b&gt; uchun. siz ustoz sifatida turibsiz.&lt;/p&gt;&lt;/div&gt;&#x27;;
+  var h=&#x27;&lt;div class=&quot;girih rounded-2xl p-5 text-white mb-5&quot;&gt;&lt;div class=&quot;text-xs bg-white/15 inline-block px-3 py-1 rounded-full text-teal-200&quot;&gt;faqat &#x27;+admin_email+&#x27;&lt;/div&gt;&lt;h3 class=&quot;text-xl font-extrabold mt-2&quot;&gt;ustozlarni sinflarga biriktirish&lt;/h3&gt;&lt;/div&gt;&#x27;
+   +&#x27;&lt;div class=&quot;bg-white rounded-2xl border border-slate-200 p-5 mb-5&quot;&gt;&lt;div class=&quot;grid sm:grid-cols-4 gap-3&quot;&gt;&lt;select id=&quot;at&quot; class=&quot;h-10 px-3 rounded-xl border border-slate-300 text-xs&quot;&gt;&#x27;;
+  data.users.filter(function(u){return u.role===&quot;teacher&quot;;}).forEach(function(t){ h+=&#x27;&lt;option value=&quot;&#x27;+t.id+&#x27;&quot;&gt;&#x27;+esc(t.name)+&#x27; (&#x27;+esc(t.subject)+&#x27;)&lt;/option&gt;&#x27;; });
+  h+=&#x27;&lt;/select&gt;&lt;select id=&quot;ac&quot; class=&quot;h-10 px-3 rounded-xl border border-slate-300 text-xs&quot;&gt;&#x27;;
+  data.classes.forEach(function(c){ h+=&#x27;&lt;option value=&quot;&#x27;+c.id+&#x27;&quot;&gt;&#x27;+c.name+&#x27; sinf&lt;/option&gt;&#x27;; });
+  h+=&#x27;&lt;/select&gt;&lt;select id=&quot;ar&quot; class=&quot;h-10 px-3 rounded-xl border border-slate-300 text-xs&quot;&gt;&lt;option value=&quot;fan_oqituvchisi&quot;&gt;fan o‘qituvchisi&lt;/option&gt;&lt;option value=&quot;sinf_rahbari&quot;&gt;sinf rahbari&lt;/option&gt;&lt;/select&gt;&lt;button onclick=&quot;assign()&quot; class=&quot;h-10 rounded-xl bg-[#1e3a8a] text-white text-xs font-bold&quot;&gt;biriktirish&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&#x27;
+   +&#x27;&lt;div class=&quot;bg-white rounded-2xl border border-slate-200 overflow-hidden&quot;&gt;&lt;div class=&quot;p-4 border-b border-slate-200 font-bold text-sm&quot;&gt;barcha biriktiruvlar&lt;/div&gt;&lt;div class=&quot;overflow-x-auto&quot;&gt;&lt;table class=&quot;w-full text-left text-sm&quot;&gt;&lt;thead class=&quot;bg-slate-50 text-[11px] uppercase text-slate-500&quot;&gt;&lt;tr&gt;&lt;th class=&quot;py-3 px-4&quot;&gt;ustoz&lt;/th&gt;&lt;th class=&quot;py-3 px-4&quot;&gt;sinf&lt;/th&gt;&lt;th class=&quot;py-3 px-4&quot;&gt;turi&lt;/th&gt;&lt;th class=&quot;py-3 px-4&quot;&gt;&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody class=&quot;divide-y divide-slate-100&quot;&gt;&#x27;;
+  data.assignments.forEach(function(a){
+    var t=data.users.filter(function(u){return u.id===a.teacherid;})[0];
+    var c=data.classes.filter(function(x){return x.id===a.classid;})[0];
+    if(!t||!c) return;
+    h+=&#x27;&lt;tr&gt;&lt;td class=&quot;py-3 px-4&quot;&gt;&lt;div class=&quot;flex gap-2 items-center&quot;&gt;&lt;img src=&quot;&#x27;+esc(t.avatarurl)+&#x27;&quot; alt=&quot;&#x27;+esc(t.name)+&#x27;&quot; loading=&quot;lazy&quot; class=&quot;w-8 h-8 rounded-lg object-cover&quot;&gt;&lt;div&gt;&lt;b class=&quot;text-xs&quot;&gt;&#x27;+esc(t.name)+&#x27;&lt;/b&gt;&lt;div class=&quot;text-[10px] text-slate-500&quot;&gt;&#x27;+esc(t.subject)+&#x27;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/td&gt;&lt;td class=&quot;py-3 px-4 text-xs font-bold text-[#1e3a8a]&quot;&gt;&#x27;+c.name+&#x27;&lt;/td&gt;&lt;td class=&quot;py-3 px-4 text-xs whitespace-nowrap&quot;&gt;&#x27;+(a.type===&quot;sinf_rahbari&quot;?&quot;★ sinf rahbari&quot;:&quot;fan o‘qituvchisi&quot;)+&#x27;&lt;/td&gt;&lt;td class=&quot;py-3 px-4 text-right&quot;&gt;&lt;button onclick=&quot;unassign(&#x27;+a.id+&#x27;)&quot; class=&quot;text-red-600 text-xs font-bold&quot;&gt;o‘chirish&lt;/button&gt;&lt;/td&gt;&lt;/tr&gt;&#x27;;
+  });
+  return h+&#x27;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;&#x27;;
+}
+function assign(){
+  if(!isAdmin()) return;
+  var t=+document.getElementById(&quot;at&quot;).value, c=+document.getElementById(&quot;ac&quot;).value, r=document.getElementById(&quot;ar&quot;).value;
+  data.assignments.push({id:Date.now(),teacherid:t,classid:c,subject:r===&quot;sinf_rahbari&quot;?&quot;sinf rahbarligi&quot;:&quot;fan darsi&quot;,type:r});
+  if(r===&quot;sinf_rahbari&quot;){ data.classes.forEach(function(x){ if(x.id===c) x.homeroomid=t; }); }
+  save(); toast(&quot;biriktirildi&quot;); render();
+}
+function unassign(id){
+  if(!isAdmin()) return;
+  data.assignments=data.assignments.filter(function(a){return a.id!==id;});
+  save(); toast(&quot;biriktiruv o‘chirildi&quot;); render();
+}
+/* ============ AI (sayt ichidagi maʼlumotlar asosida) ============ */
+function viewAI(){
+  if(!isAdmin()) return &#x27;&lt;div class=&quot;bg-white rounded-2xl border border-amber-200 p-8&quot;&gt;&lt;h3 class=&quot;text-lg font-bold&quot;&gt;AI yordamchi faqat administrator uchun&lt;/h3&gt;&lt;p class=&quot;text-xs text-slate-600 mt-2&quot;&gt;faqat &lt;b&gt;&#x27;+admin_email+&#x27;&lt;/b&gt; akkounti AI yordamchidan foydalanadi.&lt;/p&gt;&lt;/div&gt;&#x27;;
+  var h=&#x27;&lt;div class=&quot;girih rounded-2xl p-5 text-white mb-5&quot;&gt;&lt;div class=&quot;text-xs bg-white/15 inline-block px-3 py-1 rounded-full text-teal-200&quot;&gt;faqat 1-maktab ichki maʼlumotlari&lt;/div&gt;&lt;h3 class=&quot;text-xl font-extrabold mt-2&quot;&gt;AI yordamchi &lt;span class=&quot;text-teal-200 text-xs font-bold&quot;&gt;Gemini&lt;/span&gt;&lt;/h3&gt;&lt;p class=&quot;text-xs text-slate-200 mt-1&quot;&gt;sinflar, o‘quvchilar, sinf rahbari, telefon va davomat haqida so‘rang. Sayt maʼlumotlari AI ga kontekst sifatida yuboriladi; ulanish bo‘lmasa mahalliy javob ishlaydi.&lt;/p&gt;&lt;/div&gt;&#x27;
+   +&#x27;&lt;div class=&quot;bg-white rounded-2xl border border-slate-200 p-5 mb-5&quot;&gt;&lt;div class=&quot;flex justify-between items-start flex-wrap gap-3&quot;&gt;&lt;div&gt;&lt;h4 class=&quot;font-bold text-sm&quot;&gt;📥 ZIP orqali bazaga maʼlumot qo‘shish&lt;/h4&gt;&lt;p class=&quot;text-[11px] text-slate-500 mt-1 leading-relaxed&quot;&gt;o‘quvchilar (&lt;b&gt;sinf, ism, familiya, otasi, onasi, telefon&lt;/b&gt;) yoki ustozlar (&lt;b&gt;fan, F.I.Sh., rasim, telefon, sinf rahbari&lt;/b&gt;) faylini yuklang. ZIP ichida CSV/TSV/JSON bo‘lishi mumkin, rasmlar ham qo‘shiladi.&lt;/p&gt;&lt;/div&gt;&lt;button onclick=&quot;downloadSampleZip()&quot; class=&quot;px-3 h-9 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-bold&quot;&gt;⬇️ namuna ZIP&lt;/button&gt;&lt;/div&gt;&lt;div class=&quot;flex flex-wrap gap-2 mt-3&quot;&gt;&lt;input id=&quot;zipfile&quot; type=&quot;file&quot; accept=&quot;.zip,.csv,.tsv,.txt,.json&quot; class=&quot;flex-1 min-w-[220px] text-xs border border-slate-300 rounded-xl p-2&quot;&gt;&lt;button onclick=&quot;importFile()&quot; class=&quot;px-4 h-10 rounded-xl bg-[#1e3a8a] text-white text-xs font-bold&quot;&gt;bazaga qo‘shish&lt;/button&gt;&lt;/div&gt;&lt;div id=&quot;importstatus&quot; class=&quot;text-[11px] text-slate-600 mt-2 whitespace-pre-wrap&quot;&gt;&#x27;+esc(importStatusText)+&#x27;&lt;/div&gt;&lt;/div&gt;&#x27;
+   +&#x27;&lt;div class=&quot;bg-white rounded-2xl border border-slate-200 overflow-hidden&quot;&gt;&lt;div id=&quot;chatbox&quot; class=&quot;p-4 space-y-3 h-[52vh] overflow-y-auto bg-[#fbfdff]&quot;&gt;&#x27;;
+  if(!chat.length) chat=[{role:&quot;assistant&quot;,text:&quot;assalomu alaykum, admin daler! 1-maktab maʼlumotlari bo‘yicha savol bering. masalan: «1-sinfda o‘qiydigan bolalar nechta va kimlar kelmagan?»&quot;}];
+  chat.forEach(function(m){ h+=chatBubble(m); });
+  h+=&#x27;&lt;/div&gt;&lt;div class=&quot;px-4 pt-3 flex gap-1.5 overflow-x-auto border-t border-slate-100&quot;&gt;&#x27;;
+  [&quot;1-sinfda o‘qiydigan bolalar nechta?&quot;,&quot;5-a sinf rahbari kim?&quot;,&quot;bugun kimlar kelmagan?&quot;,&quot;11-sinf o‘quvchilari&quot;,&quot;ustozlar ro‘yxati va telefonlari&quot;].forEach(function(s){ h+=&#x27;&lt;button onclick=&quot;ask(\&#x27;&#x27;+s.replace(/&#x27;/g,&quot;\\&#x27;&quot;)+&#x27;\&#x27;)&quot; class=&quot;shrink-0 px-2.5 py-1.5 rounded-lg bg-slate-100 text-[11px] font-medium text-slate-600&quot;&gt;&#x27;+esc(s)+&#x27;&lt;/button&gt;&#x27;; });
+  h+=&#x27;&lt;/div&gt;&lt;div class=&quot;p-3 flex gap-2&quot;&gt;&lt;input id=&quot;aiinput&quot; placeholder=&quot;savolingizni yozing...&quot; class=&quot;flex-1 h-11 min-w-0 px-3 rounded-xl border border-slate-300 text-sm&quot;&gt;&lt;button onclick=&quot;ask()&quot; class=&quot;h-11 px-4 rounded-xl bg-[#1e3a8a] text-white text-sm font-bold&quot;&gt;yuborish&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&#x27;;
+  return h;
+}
+function chatBubble(m){
+  if(m.role===&quot;user&quot;) return &#x27;&lt;div class=&quot;flex justify-end&quot;&gt;&lt;div class=&quot;bg-[#1e3a8a] text-white rounded-2xl rounded-br-md px-4 py-2.5 max-w-[85%] text-sm whitespace-pre-wrap&quot;&gt;&#x27;+esc(m.text)+&#x27;&lt;/div&gt;&lt;/div&gt;&#x27;;
+  return &#x27;&lt;div class=&quot;flex gap-2&quot;&gt;&lt;div class=&quot;w-8 h-8 rounded-xl bg-[#1e3a8a] text-white flex items-center justify-center shrink-0&quot;&gt;🤖&lt;/div&gt;&lt;div class=&quot;bg-white border border-slate-200 rounded-2xl rounded-bl-md px-4 py-2.5 max-w-[88%] text-[13px] whitespace-pre-wrap leading-relaxed&quot;&gt;&#x27;+esc(m.text)+&#x27;&lt;/div&gt;&lt;/div&gt;&#x27;;
+}
+function siteContext(){
+  var cls=data.classes.map(function(c){
+    return {sinf:c.name,xona:c.room,smena:c.shift,rahbar:(data.users.filter(function(u){return u.id===c.homeroomid;})[0]||{}).name||&quot;biriktirilmagan&quot;,
+      oquvchilar:data.students.filter(function(s){return s.classid===c.id;}).map(function(s){
+        var r=recFor(date,s.id);
+        return {ism:s.fullname,ota:s.father||&quot;&quot;,ona:s.mother||&quot;&quot;,tel:s.parentphone||&quot;&quot;,bugungi_holat:r?stLabel(r):&quot;belgilanmagan&quot;};
+      })};
+  });
+  var teachers=data.users.filter(function(u){return u.role===&quot;teacher&quot;;}).map(function(t){
+    return {ism:t.name,fan:t.subject,tel:t.phone,malaka:t.qualification,tajriba:t.experience,
+      sinf_rahbarligi:data.classes.filter(function(c){return c.homeroomid===t.id;}).map(function(c){return c.name;})};
+  });
+  return JSON.stringify({sana:date,maktab:&quot;1-maktab&quot;,administrator:admin_email,sinflar:cls,ustozlar:teachers});
+}
+async function geminiAnswer(q){
+  if(!GEMINI_API_KEY) return localAnswer(q);
+  var prompt=&quot;Siz 1-maktab elektron davomat tizimining AI yordamchisisiz. Faqat quyidagi ichki ma&#x27;lumotlar asosida, o&#x27;zbek tilida, qisqa va aniq javob bering. &quot;
+    +&quot;Ma&#x27;lumot yo&#x27;q bo&#x27;lsa, buni ayting. Savol davomat haqida bo&#x27;lsa, kelmaganlarning ismini yozing. Sizga yuborilgan ma&#x27;lumotlardan tashqari fakt o&#x27;ylab chiqarmang.\n\n&quot;
+    +&quot;MA&#x27;LUMOTLAR:\n&quot;+siteContext()+&quot;\n\nSAVOL: &quot;+q;
+  for(var i=0;i&lt;AI_MODELS.length;i++){
+    try{
+      var res=await fetch(&quot;https://generativelanguage.googleapis.com/v1beta/models/&quot;+AI_MODELS[i]+&quot;:generateContent?key=&quot;+encodeURIComponent(GEMINI_API_KEY),{
+        method:&quot;POST&quot;,headers:{&quot;Content-Type&quot;:&quot;application/json&quot;},
+        body:JSON.stringify({contents:[{role:&quot;user&quot;,parts:[{text:prompt}]}],generationConfig:{temperature:0.4,maxOutputTokens:2048}})
+      });
+      if(!res.ok) continue;
+      var j=await res.json(),parts=(j.candidates&amp;&amp;j.candidates[0]&amp;&amp;j.candidates[0].content&amp;&amp;j.candidates[0].content.parts)||[];
+      var txt=parts.map(function(p){return p.text||&quot;&quot;;}).join(&quot;&quot;).trim();
+      if(txt) return txt;
+    }catch(e){}
+  }
+  return localAnswer(q)+&quot;\n\n(AI xizmatiga ulanib bo‘lmadi — javob mahalliy bazadan olingdi.)&quot;;
+}
+function ask(text){
+  var q = text || (document.getElementById(&quot;aiinput&quot;)||{}).value || &quot;&quot;;
+  q=q.trim(); if(!q) return;
+  chat.push({role:&quot;user&quot;,text:q});
+  chat.push({role:&quot;assistant&quot;,text:&quot;⏳ javob tayyorlanmoqda...&quot;});
+  render();
+  setTimeout(function(){ var b=document.getElementById(&quot;chatbox&quot;); if(b) b.scrollTop=b.scrollHeight; },30);
+  geminiAnswer(q).then(function(ans){
+    chat[chat.length-1]={role:&quot;assistant&quot;,text:ans};
+    render();
+    setTimeout(function(){ var b=document.getElementById(&quot;chatbox&quot;); if(b) b.scrollTop=b.scrollHeight; },30);
+  });
+}
+function stLabel(r){ return r&amp;&amp;attStatusMap[r.status]?attStatusMap[r.status].label:&quot;belgilanmagan&quot;; }
+function localAnswer(q0){
+  var q=q0.toLowerCase();
+  if(/namuna|zip|fayl|import|qanday qo.?sh|qo.?shish usuli/.test(q)){
+    return &quot;📥 AI yordamchi fayldan maʼlumot qo‘sha oladi (faqat siz — administrator uchun).\n&quot;
+      +&quot;1) «AI yordamchi» bo‘limidagi fayl tanlash tugmasidan .zip (yoki .csv/.json) faylni tanlang.\n&quot;
+      +&quot;2) «bazaga qo‘shish» tugmasini bosing.\n&quot;
+      +&quot;3) o‘quvchilar uchun ustunlar: sinf, ism, familiya, otasi, onasi, telefon.\n&quot;
+      +&quot;4) ustozlar uchun: fan, ism, familiya, rasim (URL yoki ZIP ichidagi rasm nomi), telefon, sinf rahbari.\n&quot;
+      +&quot;Formatni ko‘rish uchun «⬇️ namuna ZIP» tugmasini bosing. Qo‘shilgandan keyin ular haqida savol berishingiz mumkin.&quot;;
+  }
+  var cm=q.match(/(\d{1,2})\s*[-–]?\s*([a-z])\b/), gm=q.match(/(\d{1,2})\s*[-–]?\s*sinf/);
+  var abet=/abet|alifbe|savod/.test(q), elem=/boshlang|1-4|1 dan 4/.test(q), mid=/o.rta|5-9/.test(q), high=/yuqori|10-11/.test(q);
+  var att=/keldi|kelmadi|kelgan|davomat|sababli|kechik/.test(q), tea=/rahbar|ustoz|o.qituvchi|oqituvchi/.test(q), stu=/o.quvchi|oquvchi|bola|ism/.test(q);
+  var scope=[]; var title=&quot;&quot;;
+  if(cm){ scope=data.classes.filter(function(c){return c.grade==+cm[1]&amp;&amp;c.section.toLowerCase()===cm[2];}); title=cm[1]+&quot;-&quot;+cm[2].toUpperCase()+&quot; sinf&quot;; }
+  else if(gm){ scope=data.classes.filter(function(c){return c.grade==+gm[1];}); title=gm[1]+&quot;-sinf&quot;; }
+  else if(abet){ scope=data.classes.filter(function(c){return c.grade===1;}); title=&quot;1-sinf (abet / alifbe)&quot;; }
+  else if(elem){ scope=data.classes.filter(function(c){return c.grade&lt;=4;}); title=&quot;boshlang‘ich sinflar (1–4)&quot;; }
+  else if(mid){ scope=data.classes.filter(function(c){return c.grade&gt;=5&amp;&amp;c.grade&lt;=9;}); title=&quot;o‘rta sinflar (5–9)&quot;; }
+  else if(high){ scope=data.classes.filter(function(c){return c.grade&gt;=10;}); title=&quot;yuqori sinflar (10–11)&quot;; }
+  var words=q.split(/[^a-zʻ&#x27;]+/).filter(function(w){return w.length&gt;=4&amp;&amp;!/sinf|nechta|qancha|o.quvchi|keldi|kelmadi|davomat|rahbar|ustoz|maktab/.test(w);});
+  var found=[];
+  data.classes.forEach(function(c){ data.students.filter(function(s){return s.classid===c.id;}).forEach(function(s){ if(words.some(function(w){return s.fullname.toLowerCase().indexOf(w)&gt;=0;})) found.push({c:c,s:s}); }); });
+  if(found.length&amp;&amp;!cm&amp;&amp;!gm){ return &quot;🔎 bazadan topildi:\n&quot;+found.slice(0,10).map(function(f){ var r=(data.attendance[date]||{})[f.s.id]; return &quot;• &quot;+f.s.fullname+&quot; — &quot;+f.c.name+&quot; sinf | rahbar: &quot;+((data.users.filter(function(u){return u.id===f.c.homeroomid;})[0]||{}).name||&quot;—&quot;)+&quot; | tel: &quot;+f.s.parentphone+&quot; | bugun: &quot;+(r?stLabel(r):&quot;belgilanmagan&quot;); }).join(&quot;\n&quot;); }
+  if(att&amp;&amp;!scope.length&amp;&amp;!cm&amp;&amp;!gm&amp;&amp;(/kimlar|kim keldi|kim yo&#x27;q|kim yo‘q|ro&#x27;yxat|royxat/.test(q))){
+    var abs=[];
+    data.classes.forEach(function(c){ data.students.filter(function(s){return s.classid===c.id;}).forEach(function(s){ var r=(data.attendance[date]||{})[s.id]; if(r&amp;&amp;(r.status===&quot;absent&quot;||r.status===&quot;excused&quot;)) abs.push(&quot;• &quot;+c.name+&quot; sinf — &quot;+s.fullname+&quot; (&quot;+stLabel(r)+&quot;)&quot;); }); });
+    if(abs.length) return &quot;🚫 bugun kelmaganlar (&quot;+abs.length+&quot; nafar):\n&quot;+abs.slice(0,60).join(&quot;\n&quot;);
+  }
+  if(scope.length){
+    var out=[&quot;📚 &quot;+title+&quot; bo‘yicha maʼlumot (&quot;+date+&quot;):&quot;];
+    var tot={present:0,absent:0,excused:0,late:0,n:0};
+    scope.forEach(function(c){ var st=data.students.filter(function(s){return s.classid===c.id;}), cn=counts(st,date); tot.present+=cn.present; tot.absent+=cn.absent; tot.excused+=cn.excused; tot.late+=cn.late; tot.n+=st.length; });
+    out.push(&quot;• jami &quot;+scope.length+&quot; ta sinf, &quot;+tot.n+&quot; nafar o‘quvchi.&quot;);
+    if(att) out.push(&quot;• bugungi davomat: keldi &quot;+tot.present+&quot;, kechikdi &quot;+tot.late+&quot;, sababli &quot;+tot.excused+&quot;, kelmadi &quot;+tot.absent+&quot;.&quot;);
+    scope.forEach(function(c){
+      var st=data.students.filter(function(s){return s.classid===c.id;}), cn=counts(st,date);
+      var hr=(data.users.filter(function(u){return u.id===c.homeroomid;})[0]||{}).name||&quot;biriktirilmagan&quot;;
+      out.push(&quot;\n&quot;+c.name+&quot; sinf — &quot;+st.length+&quot; nafar o‘quvchi | &quot;+c.room+&quot; | &quot;+c.shift+&quot; | sinf rahbari: &quot;+hr);
+      if(att){ out.push(&quot;davomat: keldi &quot;+cn.present+&quot;, kechikdi &quot;+cn.late+&quot;, sababli &quot;+cn.excused+&quot;, kelmadi &quot;+cn.absent); var ab=st.filter(function(s){ var r=(data.attendance[date]||{})[s.id]; return r&amp;&amp;(r.status===&quot;absent&quot;||r.status===&quot;excused&quot;); }); if(ab.length) out.push(&quot;kelmaganlar: &quot;+ab.map(function(s){return s.fullname+&quot; (&quot;+stLabel((data.attendance[date]||{})[s.id])+&quot;)&quot;;}).join(&quot;, &quot;)); }
+      if(stu||att||cm||gm) out.push(&quot;o‘quvchilar: &quot;+st.map(function(s){ var r=(data.attendance[date]||{})[s.id]; return s.fullname+&quot; (&quot;+s.parentphone+(att?&quot;, &quot;+(r?stLabel(r):&quot;—&quot;):&quot;&quot;)+&quot;)&quot;; }).join(&quot;, &quot;));
+    });
+    return out.join(&quot;\n&quot;);
+  }
+  if(tea){
+    return &quot;👨‍🏫 1-maktab ustozlari (&quot;+data.users.filter(function(u){return u.role===&quot;teacher&quot;;}).length+&quot; nafar):\n&quot;+data.users.filter(function(u){return u.role===&quot;teacher&quot;;}).map(function(t){
+      var hr=data.classes.filter(function(c){return c.homeroomid===t.id;}).map(function(c){return c.name;});
+      return &quot;• &quot;+t.name+&quot; — &quot;+t.subject+&quot; | tel: &quot;+t.phone+&quot; | sinf rahbari: &quot;+(hr.length?hr.join(&quot;, &quot;):&quot;yo‘q&quot;);
+    }).join(&quot;\n&quot;);
+  }
+  var all=data.students, c2=counts(all,date), rate=all.length?Math.round((c2.present+c2.late)/all.length*100):100;
+  var o=[&quot;🏫 1-maktab — umumiy maʼlumot (&quot;+date+&quot;)&quot;,&quot;• administrator: admin daler (&quot;+admin_email+&quot;)&quot;,&quot;• &quot;+data.classes.length+&quot; ta sinf (1–11), &quot;+all.length+&quot; nafar o‘quvchi, &quot;+data.users.filter(function(u){return u.role===&quot;teacher&quot;;}).length+&quot; nafar ustoz.&quot;,&quot;• bugungi davomat: keldi &quot;+c2.present+&quot;, kelmadi &quot;+c2.absent+&quot;, daraja &quot;+rate+&quot;%.&quot;,&quot;&quot;];
+  for(var g=1;g&lt;=11;g++){ var cs=data.classes.filter(function(c){return c.grade===g;}), n=data.students.filter(function(s){return cs.some(function(c){return c.id===s.classid;});}).length; o.push(&quot;• &quot;+g+&quot;-sinf: &quot;+cs.length+&quot; sinf (&quot;+cs.map(function(c){return c.name;}).join(&quot;, &quot;)+&quot;) — &quot;+n+&quot; nafar&quot;); }
+  return o.join(&quot;\n&quot;);
+}
+/* ============ ZIP / fayl importi (AI yordamchi) ============ */
+function nid(){ return Date.now()+Math.floor(Math.random()*1000000); }
+function splitLine(line,delim){
+  var out=[],cur=&quot;&quot;,q=false;
+  for(var i=0;i&lt;line.length;i++){
+    var ch=line[i];
+    if(ch===&#x27;&quot;&#x27;){ if(q&amp;&amp;line[i+1]===&#x27;&quot;&#x27;){cur+=&#x27;&quot;&#x27;;i++;} else q=!q; }
+    else if(ch===delim&amp;&amp;!q){ out.push(cur.trim()); cur=&quot;&quot;; }
+    else cur+=ch;
+  }
+  out.push(cur.trim()); return out;
+}
+function crc32(u8){
+  var table=[],c;
+  for(var n=0;n&lt;256;n++){ c=n; for(var k=0;k&lt;8;k++) c=(c&amp;1)?(0xEDB88320^(c&gt;&gt;&gt;1)):(c&gt;&gt;&gt;1); table[n]=c&gt;&gt;&gt;0; }
+  var crc=0xFFFFFFFF;
+  for(var i=0;i&lt;u8.length;i++) crc=table[(crc^u8[i])&amp;0xFF]^(crc&gt;&gt;&gt;8);
+  return (crc^0xFFFFFFFF)&gt;&gt;&gt;0;
+}
+function zipStore(files){
+  var enc=new TextEncoder(),parts=[],central=[],offset=0;
+  files.forEach(function(f){
+    var name=enc.encode(f.name),bytes=enc.encode(f.text),crc=crc32(bytes);
+    var lh=new Uint8Array(30+name.length),dv=new DataView(lh.buffer);
+    dv.setUint32(0,0x04034b50,true);dv.setUint16(4,20,true);dv.setUint16(6,0,true);dv.setUint16(8,0,true);
+    dv.setUint16(10,0,true);dv.setUint16(12,0,true);dv.setUint32(14,crc,true);
+    dv.setUint32(18,bytes.length,true);dv.setUint32(22,bytes.length,true);
+    dv.setUint16(26,name.length,true);dv.setUint16(28,0,true);lh.set(name,30);
+    parts.push(lh,bytes);
+    var ch=new Uint8Array(46+name.length),cd=new DataView(ch.buffer);
+    cd.setUint32(0,0x02014b50,true);cd.setUint16(4,20,true);cd.setUint16(6,20,true);
+    cd.setUint16(8,0,true);cd.setUint16(10,0,true);cd.setUint16(12,0,true);cd.setUint16(14,0,true);
+    cd.setUint32(16,crc,true);cd.setUint32(20,bytes.length,true);cd.setUint32(24,bytes.length,true);
+    cd.setUint16(28,name.length,true);cd.setUint32(42,offset,true);ch.set(name,46);
+    central.push(ch); offset+=lh.length+bytes.length;
+  });
+  var csize=central.reduce(function(a,b){return a+b.length;},0),end=new Uint8Array(22),ev=new DataView(end.buffer);
+  ev.setUint32(0,0x06054b50,true);ev.setUint16(8,files.length,true);ev.setUint16(10,files.length,true);
+  ev.setUint32(12,csize,true);ev.setUint32(16,offset,true);
+  return new Blob(parts.concat(central,[end]),{type:&quot;application/zip&quot;});
+}
+function downloadSampleZip(){
+  try{
+    var z=zipStore([
+      {name:&quot;oquvchilar.csv&quot;,text:&quot;sinf,ism,familiya,otasi,onasi,telefon\n5-a,alisher,abdullayev,bahodirov,abdullayeva,+998 90 111 22 33\n1-b,rayhona,karimova,karimov,sobirova,+998 91 222 33 44\n&quot;},
+      {name:&quot;ustozlar.csv&quot;,text:&quot;fan,ism,familiya,rasim,telefon,sinf_rahbari\nmatematika,dilnoza,karimova,,+998 90 345 12 88,1-a\nfizika,jahongir,tursunov,,+998 93 512 44 90,2-a\n&quot;},
+      {name:&quot;README.txt&quot;,text:&quot;1-maktab AI importi uchun namuna.\nCSV ustunlari (oquvchilar): sinf, ism, familiya, otasi, onasi, telefon.\nCSV ustunlari (ustozlar): fan, ism, familiya, rasim, telefon, sinf rahbari.\nrasim ustuniga rasm URL yoki ZIP ichidagi rasm fayli nomini yozing.\nFayllarni ZIP qilib AI yordamchi bo&#x27;limida yuklang.\n&quot;}
+    ]);
+    var a=document.createElement(&quot;a&quot;);a.href=URL.createObjectURL(z);a.download=&quot;1-maktab-namuna.zip&quot;;a.click();
+    toast(&quot;namuna ZIP yuklab olindi&quot;);
+  }catch(e){ toast(&quot;namuna yaratishda xatolik&quot;); }
+}
+async function readZip(file){
+  var buf=new Uint8Array(await file.arrayBuffer());
+  var dv=new DataView(buf.buffer,buf.byteOffset,buf.byteLength),eocd=-1;
+  for(var i=buf.length-22;i&gt;=0;i--){ if(dv.getUint32(i,true)===0x06054b50){ eocd=i; break; } }
+  if(eocd&lt;0) throw new Error(&quot;ZIP formati topilmadi&quot;);
+  var count=dv.getUint16(eocd+10,true),off=dv.getUint32(eocd+16,true),out=[],dec=new TextDecoder(&quot;utf-8&quot;);
+  for(var n=0;n&lt;count&amp;&amp;off+46&lt;=buf.length;n++){
+    if(dv.getUint32(off,true)!==0x02014b50) break;
+    var method=dv.getUint16(off+10,true),csize=dv.getUint32(off+20,true);
+    var nl=dv.getUint16(off+28,true),el=dv.getUint16(off+30,true),cl=dv.getUint16(off+32,true),lho=dv.getUint32(off+42,true);
+    var name=dec.decode(buf.subarray(off+46,off+46+nl));
+    if(dv.getUint32(lho,true)===0x04034b50){
+      var lnl=dv.getUint16(lho+26,true),lel=dv.getUint16(lho+28,true),ds=lho+30+lnl+lel;
+      var comp=buf.subarray(ds,ds+csize),ext=(name.split(&quot;.&quot;).pop()||&quot;&quot;).toLowerCase();
+      if(/^(png|jpe?g|gif|webp|svg)$/.test(ext)){
+        var mime=ext===&quot;svg&quot;?&quot;image/svg+xml&quot;:(ext===&quot;jpg&quot;||ext===&quot;jpeg&quot;?&quot;image/jpeg&quot;:&quot;image/&quot;+ext),bin=&quot;&quot;;
+        for(var b=0;b&lt;comp.length;b++) bin+=String.fromCharCode(comp[b]);
+        out.push({name:name,type:&quot;image&quot;,dataUrl:&quot;data:&quot;+mime+&quot;;base64,&quot;+btoa(bin)});
+      } else {
+        var text;
+        if(method===0) text=dec.decode(comp);
+        else if(method===8){
+          if(typeof DecompressionStream===&quot;undefined&quot;) throw new Error(&quot;brauzer deflate ZIP-ni ocholmaydi, Chrome/Edge yangilang&quot;);
+          text=await new Response(new Blob([comp]).stream().pipeThrough(new DecompressionStream(&quot;deflate-raw&quot;))).text();
+        } else throw new Error(&quot;ZIP siqish usuli qo‘llab-quvvatlanmadi&quot;);
+        out.push({name:name,type:&quot;text&quot;,text:text});
+      }
+    }
+    off+=46+nl+el+cl;
+  }
+  return out;
+}
+function findClass(raw,create){
+  var s=String(raw||&quot;&quot;).trim().toLowerCase().replace(/\s+/g,&quot;&quot;),m=s.match(/(\d{1,2})[\s-]*([a-zʻ&#x27;]{0,2})/);
+  var grade=m?+m[1]:1,sec=m&amp;&amp;m[2]?m[2]:&quot;a&quot;;
+  var c=data.classes.filter(function(x){return x.grade===grade&amp;&amp;x.section===sec;})[0];
+  if(!c&amp;&amp;create){ c={id:nid(),grade:grade,section:sec,name:grade+&quot;-&quot;+sec,room:&quot;—&quot;,shift:&quot;1-smena&quot;,homeroomid:null}; data.classes.push(c); }
+  return c;
+}
+function parseImportEntries(entries){
+  var addedS=0,addedT=0,skipped=0,notes=[],images={};
+  entries.forEach(function(e){ if(e.type===&quot;image&quot;) images[e.name.toLowerCase().split(/[\\/]/).pop()]=e.dataUrl; });
+  entries.forEach(function(e){
+    if(e.type!==&quot;text&quot;) return;
+    var text=e.text.replace(/^\uFEFF/,&quot;&quot;).trim(); if(!text) return;
+    var lower=e.name.toLowerCase(),rows;
+    if(lower.endsWith(&quot;.json&quot;)){
+      try{ var j=JSON.parse(text); rows=Array.isArray(j)?j:(j.students||j.oquvchilar||j.teachers||j.ustozlar||j.data||[]); }
+      catch(err){ notes.push(e.name+&quot;: JSON noto‘g‘ri&quot;); return; }
+    } else {
+      var lines=text.split(/\r?\n/).filter(function(l){return l.trim();});
+      var delim=lines[0].indexOf(&quot;\t&quot;)&gt;=0?&quot;\t&quot;:(lines[0].indexOf(&quot;;&quot;)&gt;=0?&quot;;&quot;:&quot;,&quot;);
+      rows=lines.map(function(l){return splitLine(l,delim);});
+    }
+    if(!rows.length||!Array.isArray(rows)) return;
+    var kind=/o.?quvchi|student|bola/.test(lower)?&quot;student&quot;:(/ustoz|teacher|o.?qituvchi/.test(lower)?&quot;teacher&quot;:&quot;&quot;);
+    var head=rows[0].map(function(x){return String(x).toLowerCase();});
+    var hasHeader=head.some(function(h){return /sinf|class|ism|name|fan|subject|familiya|telefon|tel|phone|rasim|photo/.test(h);});
+    if(hasHeader) rows=rows.slice(1); else head=[];
+    var idx=function(keys){ for(var i=0;i&lt;head.length;i++){ if(keys.some(function(k){return head[i].indexOf(k)&gt;=0;})) return i; } return -1; };
+    var isTeacher=kind===&quot;teacher&quot;||(kind!==&quot;student&quot;&amp;&amp;head.some(function(h){return /fan|subject|rasim|photo|ustoz|teacher/.test(h);}));
+    rows.forEach(function(r,ri){
+      if(!r||!r.length||!r.some(function(c){return String(c).trim();})) return;
+      var v=function(i){ return i&gt;=0&amp;&amp;i&lt;r.length?String(r[i]).trim():&quot;&quot;; };
+      if(isTeacher){
+        var fan=v(idx([&quot;fan&quot;,&quot;subject&quot;,&quot;dars&quot;]))||v(0);
+        var ism=(v(idx([&quot;ism&quot;,&quot;name&quot;,&quot;first&quot;]))+&quot; &quot;+v(idx([&quot;familiya&quot;,&quot;last&quot;,&quot;surname&quot;,&quot;fio&quot;]))).trim()||v(1)||v(0);
+        var ras=v(idx([&quot;rasim&quot;,&quot;rasm&quot;,&quot;photo&quot;,&quot;image&quot;,&quot;avatar&quot;,&quot;fayl&quot;])),tel=v(idx([&quot;telefon&quot;,&quot;tel&quot;,&quot;phone&quot;,&quot;nomer&quot;]));
+        var room=v(idx([&quot;sinf&quot;,&quot;rahbari&quot;,&quot;homeroom&quot;,&quot;class&quot;]));
+        if(!ism||!fan){ skipped++; return; }
+        var avatar=portraits[addedT%portraits.length];
+        if(ras){
+          if(/^https?:|^data:/.test(ras)) avatar=ras;
+          else { var key=Object.keys(images).filter(function(k){return k===ras.toLowerCase()||k.indexOf(ras.toLowerCase())&gt;=0;})[0]; if(key) avatar=images[key]; }
+        }
+        var t={id:nid(),name:ism.toLowerCase(),email:&quot;ustoz&quot;+(nid()%100000)+&quot;@maktab.uz&quot;,password:&quot;ustoz123&quot;,role:&quot;teacher&quot;,subject:fan,phone:tel||&quot;—&quot;,avatarurl:avatar,qualification:v(idx([&quot;malaka&quot;,&quot;qualification&quot;]))||&quot;oliy toifali o‘qituvchi&quot;,experience:+v(idx([&quot;tajriba&quot;,&quot;experience&quot;]))||5};
+        data.users.push(t);
+        var c=findClass(room,false); if(c){ c.homeroomid=t.id; data.assignments.push({id:nid(),teacherid:t.id,classid:c.id,subject:&quot;sinf rahbarligi&quot;,type:&quot;sinf_rahbari&quot;}); }
+        addedT++;
+      } else {
+        var clsRaw=v(idx([&quot;sinf&quot;,&quot;class&quot;]))||v(0),first=v(idx([&quot;ism&quot;,&quot;name&quot;,&quot;first&quot;]))||v(1);
+        var last=v(idx([&quot;familiya&quot;,&quot;last&quot;,&quot;surname&quot;]))||v(2),father=v(idx([&quot;otasi&quot;,&quot;father&quot;,&quot;ota&quot;]))||v(3);
+        var mother=v(idx([&quot;onasi&quot;,&quot;mother&quot;,&quot;ona&quot;]))||v(4),phone=v(idx([&quot;telefon&quot;,&quot;tel&quot;,&quot;phone&quot;,&quot;nomer&quot;]))||v(5);
+        if(!first&amp;&amp;!last){ skipped++; return; }
+        var c2=findClass(clsRaw,true);
+        data.students.push({id:nid(),classid:c2.id,fullname:(last+&quot; &quot;+first+(father?&quot; &quot;+father:&quot;&quot;)).trim(),father:father,mother:mother,gender:&quot;o‘g‘il&quot;,year:2013,parentphone:phone||&quot;—&quot;});
+        addedS++;
+      }
+    });
+  });
+  return {students:addedS,teachers:addedT,skipped:skipped,notes:notes};
+}
+async function importFile(){
+  if(!isAdmin()){ toast(&quot;faqat administrator&quot;); return; }
+  var inp=document.getElementById(&quot;zipfile&quot;),f=inp&amp;&amp;inp.files&amp;&amp;inp.files[0];
+  if(!f){ toast(&quot;avval fayl tanlang&quot;); return; }
+  importStatusText=&quot;⏳ fayl o‘qilmoqda: &quot;+f.name; render();
+  try{
+    var entries=f.name.toLowerCase().endsWith(&quot;.zip&quot;)?await readZip(f):[{name:f.name,type:&quot;text&quot;,text:await f.text()}];
+    var r=parseImportEntries(entries);
+    save();
+    importStatusText=&quot;✅ tayyor: &quot;+r.students+&quot; o‘quvchi, &quot;+r.teachers+&quot; ustoz qo‘shildi, &quot;+r.skipped+&quot; satr o‘tkazildi.&quot;+(r.notes.length?&quot;\n&quot;+r.notes.join(&quot;\n&quot;):&quot;&quot;);
+    chat.push({role:&quot;user&quot;,text:f.name+&quot; faylini bazaga qo‘sh&quot;});
+    chat.push({role:&quot;assistant&quot;,text:&quot;📥 “&quot;+f.name+&quot;” o‘qildi.\n&quot;+importStatusText+&quot;\nEndi bu maʼlumotlar sinflar, davomat va AI javoblarida ko‘rinadi.&quot;});
+    toast(&quot;maʼlumotlar qo‘shildi&quot;);
+  }catch(err){
+    importStatusText=&quot;❌ xatolik: &quot;+err.message;
+    chat.push({role:&quot;assistant&quot;,text:&quot;❌ faylni o‘qib bo‘lmadi: &quot;+err.message+&quot;\nNamuna ZIP-ni yuklab, fayl formatini tekshiring.&quot;});
+    toast(&quot;faylni o‘qib bo‘lmadi&quot;);
+  }
+  render();
+}
+/* ============ kodni yuklab olish ============ */
+function downloadSelf(){
+  var html=&quot;&lt;!doctype html&gt;\n&quot;+document.documentElement.outerHTML;
+  var blob=new Blob([html],{type:&quot;text/html;charset=utf-8&quot;});
+  var a=document.createElement(&quot;a&quot;); a.href=URL.createObjectURL(blob); a.download=&quot;1-maktab-davomat.html&quot;; a.click();
+  toast(&quot;sayt kodi yuklab olindi&quot;);
+}
+/* ============ ishga tushirish ============ */
+load();
+document.getElementById(&quot;loginemail&quot;).value=admin_email;
+document.getElementById(&quot;rolehint&quot;).innerHTML=&quot;👑 tasdiqlandi: &lt;b&gt;bosh administrator&lt;/b&gt; huquqi beriladi.&quot;;
+document.getElementById(&quot;loginname&quot;).classList.add(&quot;hide&quot;);
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</textarea><script>async function copyIt(){var t=document.getElementById('t');try{await navigator.clipboard.writeText(t.value)}catch(e){t.select();t.setSelectionRange(0,999999);document.execCommand('copy')}alert('Nusxalandi. Endi GitHub ga yopishtiring.')}</script></body></html>
